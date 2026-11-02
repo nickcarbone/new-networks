@@ -6935,8 +6935,8 @@
   "mnc": "19",
   "country": "Sweden",
   "scope": "geographic",
-  "network": "Vecton Mobile (Sweden) Ltd",
-  "status": "withdrawn",
+  "network": "Hi3G Access AB",
+  "status": "active",
   "history": [
    {
     "event": "baseline",
@@ -6949,6 +6949,12 @@
     "issue": 1320,
     "date": "2025-07-15",
     "network": "Vecton Mobile (Sweden) Ltd"
+   },
+   {
+    "event": "reassigned",
+    "issue": 1351,
+    "date": "2026-11-01",
+    "network": "Hi3G Access AB"
    }
   ]
  },
@@ -35041,7 +35047,7 @@
   "mnc": "01",
   "country": "Algeria",
   "scope": "geographic",
-  "network": "Algérie Télécom Mobile « ATM » / GSM/public",
+  "network": "ATM Mobilis S.P.A",
   "status": "active",
   "history": [
    {
@@ -35049,6 +35055,13 @@
     "issue": 1280,
     "date": "2023-11-15",
     "network": "Algérie Télécom Mobile « ATM » / GSM/public"
+   },
+   {
+    "event": "amended",
+    "issue": 1351,
+    "date": "2026-11-01",
+    "network": "ATM Mobilis S.P.A",
+    "previous": "Algérie Télécom Mobile « ATM » / GSM/public"
    }
   ]
  },
@@ -35057,7 +35070,7 @@
   "mnc": "02",
   "country": "Algeria",
   "scope": "geographic",
-  "network": "Optimum Télécom Algérie « OTA » / GSM/public",
+  "network": "Optimum Télécom Algérie S.P.A",
   "status": "active",
   "history": [
    {
@@ -35065,6 +35078,13 @@
     "issue": 1280,
     "date": "2023-11-15",
     "network": "Optimum Télécom Algérie « OTA » / GSM/public"
+   },
+   {
+    "event": "amended",
+    "issue": 1351,
+    "date": "2026-11-01",
+    "network": "Optimum Télécom Algérie S.P.A",
+    "previous": "Optimum Télécom Algérie « OTA » / GSM/public"
    }
   ]
  },
@@ -35073,7 +35093,7 @@
   "mnc": "03",
   "country": "Algeria",
   "scope": "geographic",
-  "network": "Wataniya Télécom Algérie « WTA » / GSM/public",
+  "network": "Wataniya Télécom Algérie S.P.A",
   "status": "active",
   "history": [
    {
@@ -35081,6 +35101,13 @@
     "issue": 1280,
     "date": "2023-11-15",
     "network": "Wataniya Télécom Algérie « WTA » / GSM/public"
+   },
+   {
+    "event": "amended",
+    "issue": 1351,
+    "date": "2026-11-01",
+    "network": "Wataniya Télécom Algérie S.P.A",
+    "previous": "Wataniya Télécom Algérie « WTA » / GSM/public"
    }
   ]
  },
@@ -35090,12 +35117,18 @@
   "country": "Algeria",
   "scope": "geographic",
   "network": "Algérie Télécom « AT » / WLL / public",
-  "status": "active",
+  "status": "withdrawn",
   "history": [
    {
     "event": "baseline",
     "issue": 1280,
     "date": "2023-11-15",
+    "network": "Algérie Télécom « AT » / WLL / public"
+   },
+   {
+    "event": "withdrawn",
+    "issue": 1351,
+    "date": "2026-11-01",
     "network": "Algérie Télécom « AT » / WLL / public"
    }
   ]
@@ -35105,7 +35138,7 @@
   "mnc": "09",
   "country": "Algeria",
   "scope": "geographic",
-  "network": "Algérie Télécom « AT » / LTE Fixe / public",
+  "network": "Algérie Télécom S.P.A",
   "status": "active",
   "history": [
    {
@@ -35113,6 +35146,13 @@
     "issue": 1280,
     "date": "2023-11-15",
     "network": "Algérie Télécom « AT » / LTE Fixe / public"
+   },
+   {
+    "event": "amended",
+    "issue": 1351,
+    "date": "2026-11-01",
+    "network": "Algérie Télécom S.P.A",
+    "previous": "Algérie Télécom « AT » / LTE Fixe / public"
    }
   ]
  },
@@ -42075,6 +42115,22 @@
  },
  {
   "mcc": "901",
+  "mnc": "42",
+  "country": "International (shared code)",
+  "scope": "international",
+  "network": "Net Feasa Limited",
+  "status": "active",
+  "history": [
+   {
+    "event": "assigned",
+    "issue": 1351,
+    "date": "2026-11-01",
+    "network": "Net Feasa Limited"
+   }
+  ]
+ },
+ {
+  "mcc": "901",
   "mnc": "43",
   "country": "International (shared code)",
   "scope": "international",
@@ -42427,6 +42483,22 @@
     "issue": 1280,
     "date": "2023-11-15",
     "network": "Syniverse Technologies, LLC"
+   }
+  ]
+ },
+ {
+  "mcc": "901",
+  "mnc": "65",
+  "country": "International (shared code)",
+  "scope": "international",
+  "network": "SIMpracy LTD",
+  "status": "active",
+  "history": [
+   {
+    "event": "assigned",
+    "issue": 1351,
+    "date": "2026-11-01",
+    "network": "SIMpracy LTD"
    }
   ]
  },
@@ -43027,7 +43099,7 @@
   "country": "Trial of a proposed new international service (shared code)",
   "scope": "trial",
   "network": "E-Space Inc.",
-  "status": "active",
+  "status": "withdrawn",
   "history": [
    {
     "event": "assigned",
@@ -43041,6 +43113,12 @@
     "date": "2025-11-01",
     "network": "E-Space Inc.",
     "previous": "E-Space Inc."
+   },
+   {
+    "event": "withdrawn",
+    "issue": 1351,
+    "date": "2026-11-01",
+    "network": "E-Space Inc."
    }
   ],
   "note": "(temporary assignment for trial until 17.X.2026)"

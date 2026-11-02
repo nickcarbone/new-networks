@@ -172,9 +172,102 @@
   ],
   "1349": [
    65
+  ],
+  "1351": [
+   67
   ]
  },
  "entries": [
+  {
+   "issue": 1351,
+   "amendment": 67,
+   "country": "Algeria",
+   "op": "SUP",
+   "mcc": "603",
+   "mnc": "07",
+   "name": "Algérie Télécom « AT » / WLL / public",
+   "note": null
+  },
+  {
+   "issue": 1351,
+   "amendment": 67,
+   "country": "Algeria",
+   "op": "LIR",
+   "mcc": "603",
+   "mnc": "01",
+   "name": "ATM Mobilis S.P.A",
+   "note": null
+  },
+  {
+   "issue": 1351,
+   "amendment": 67,
+   "country": "Algeria",
+   "op": "LIR",
+   "mcc": "603",
+   "mnc": "02",
+   "name": "Optimum Télécom Algérie S.P.A",
+   "note": null
+  },
+  {
+   "issue": 1351,
+   "amendment": 67,
+   "country": "Algeria",
+   "op": "LIR",
+   "mcc": "603",
+   "mnc": "03",
+   "name": "Wataniya Télécom Algérie S.P.A",
+   "note": null
+  },
+  {
+   "issue": 1351,
+   "amendment": 67,
+   "country": "Algeria",
+   "op": "LIR",
+   "mcc": "603",
+   "mnc": "09",
+   "name": "Algérie Télécom S.P.A",
+   "note": null
+  },
+  {
+   "issue": 1351,
+   "amendment": 67,
+   "country": "Sweden",
+   "op": "ADD",
+   "mcc": "240",
+   "mnc": "19",
+   "name": "Hi3G Access AB",
+   "note": null
+  },
+  {
+   "issue": 1351,
+   "amendment": 67,
+   "country": "International Mobile, shared code",
+   "op": "ADD",
+   "mcc": "901",
+   "mnc": "42",
+   "name": "Net Feasa Limited",
+   "note": null
+  },
+  {
+   "issue": 1351,
+   "amendment": 67,
+   "country": "International Mobile, shared code",
+   "op": "ADD",
+   "mcc": "901",
+   "mnc": "65",
+   "name": "SIMpracy LTD",
+   "note": null
+  },
+  {
+   "issue": 1351,
+   "amendment": 67,
+   "country": "Trial of a proposed new international telecommunication service, shared code",
+   "op": "SUP",
+   "mcc": "991",
+   "mnc": "04",
+   "name": "E-Space Inc.(end of temporary assignment for trial on 18 October 2026)",
+   "note": null
+  },
   {
    "issue": 1282,
    "amendment": 1,

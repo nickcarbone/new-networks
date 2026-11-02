@@ -14,6 +14,16 @@
    "registry": "us_imsi",
    "country": "United States",
    "mcc": "316",
+   "mnc": "090",
+   "holder": "NorthWestern Corporation",
+   "status": "assigned",
+   "date": null,
+   "remark": null
+  },
+  {
+   "registry": "us_imsi",
+   "country": "United States",
+   "mcc": "316",
    "mnc": "080",
    "holder": "Talus Communications",
    "status": "assigned",
@@ -665,7 +675,7 @@
    "country": "United States",
    "mcc": "314",
    "mnc": "420",
-   "holder": "Cox Communications, Inc",
+   "holder": "Pending",
    "status": "assigned",
    "date": null,
    "remark": null
@@ -5818,7 +5828,7 @@
    "holder": "Every-Day Computers Inc.",
    "status": "assigned",
    "date": "2026-01-13",
-   "remark": "Assigned"
+   "remark": "In Service"
   },
   {
    "registry": "ca_cnac",

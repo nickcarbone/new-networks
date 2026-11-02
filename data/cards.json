@@ -244,6 +244,304 @@
      "url": "https://en.wikipedia.org/wiki/Airtel_Africa"
     }
    ]
+  },
+  {
+   "id": "algerie-telecom-wll-603-07-1351",
+   "issue": 1351,
+   "codes": [
+    "603 07"
+   ],
+   "type": "operator",
+   "type_tier": "stated",
+   "headline": "Algérie Télécom's WLL network code is withdrawn from the ITU register.",
+   "headline_tiers": [
+    "registry"
+   ],
+   "claims": [
+    {
+     "t": "registry",
+     "text": "Code 603 07, held by Algérie Télécom for its WLL (wireless local loop) service, is withdrawn in ITU Operational Bulletin No. 1351 of 1 November 2026.",
+     "src": [
+      0
+     ]
+    },
+    {
+     "t": "registry",
+     "text": "The bulletin does not explain the withdrawal, and no public statement from Algérie Télécom or Algeria's regulator ARPCE was found.",
+     "src": [
+      0
+     ]
+    },
+    {
+     "t": "registry",
+     "text": "In the same bulletin, Algérie Télécom's separate LTE Fixe code, 603 09, is relisted under the formal name Algérie Télécom S.P.A., along with the mobile codes of Mobilis, Djezzy and Ooredoo Algeria; none of those four changed holder.",
+     "src": [
+      0
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "ITU Operational Bulletin No. 1351, Amendment No. 67",
+     "outlet": "ITU",
+     "date": "2026-11-01",
+     "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hi3g-sweden-240-19-1351",
+   "issue": 1351,
+   "codes": [
+    "240 19"
+   ],
+   "type": "mno",
+   "type_tier": "reported",
+   "headline": "A Swedish network code once used by Vectone Mobile passes to Hi3G Access AB, operator of the Tre network.",
+   "headline_tiers": [
+    "registry",
+    "reported"
+   ],
+   "claims": [
+    {
+     "t": "registry",
+     "text": "Code 240 19 is reassigned from \"Vecton Mobile (Sweden) Ltd\" to Hi3G Access AB in ITU Operational Bulletin No. 1351 of 1 November 2026.",
+     "src": [
+      0
+     ]
+    },
+    {
+     "t": "registry",
+     "text": "Sweden's regulator, PTS, lists MNC 19 under code 240 as assigned to \"Vectone Mobile (Sweden) Ltd\" by a decision of 15 October 2009, for GSM and UMTS use; this is evidently the holder the ITU bulletin spells \"Vecton Mobile\".",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "reported",
+     "text": "Hi3G Access AB is the operating company behind Sweden's \"3\" (Tre) mobile brand, a joint venture between CK Hutchison Holdings (60%) and Investor AB (40%) since 2000.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "reported",
+     "text": "Vectone Mobile is a UK-based group of mobile virtual network operators that has wound down market by market: its Portugal company went into creditors' voluntary liquidation in December 2018, it ended its Netherlands service around 2023, and by December 2023 a rival UK operator said it believed Vectone had recently stopped all UK operations.",
+     "src": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "registry",
+     "text": "No source specific to Sweden confirming when Vectone Mobile (Sweden) Ltd stopped trading, or why the code moved to Hi3G specifically, was found.",
+     "src": [
+      0
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "ITU Operational Bulletin No. 1351, Amendment No. 67",
+     "outlet": "ITU",
+     "date": "2026-11-01",
+     "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
+    },
+    {
+     "title": "Nummerplan för mobilnätskoder (MNC)",
+     "outlet": "PTS (Sweden)",
+     "date": "2024-02-29",
+     "url": "https://www.pts.se/globalassets/startpage/dokument/bransch/telefoni/nummer-och-adressering/tekniska-planer/plan-mnc-rev-2024-02-29.pdf"
+    },
+    {
+     "title": "Tre / Hi3G",
+     "outlet": "Telekområdgivarna",
+     "date": "2025-11-04",
+     "url": "https://telekomradgivarna.se/en/operatorer/tre-hi3g/"
+    },
+    {
+     "title": "Consumers with Vectone Mobile UK numbers face ongoing issues",
+     "outlet": "ISPreview",
+     "date": "2023-12-19",
+     "url": "https://www.ispreview.co.uk/index.php/2023/12/consumers-with-vectone-mobile-uk-numbers-face-ongoing-issues.html"
+    },
+    {
+     "title": "Vectone ends MVNO services in Netherlands",
+     "outlet": "Telecompaper",
+     "date": null,
+     "url": "https://www.telecompaper.com/news/vectone-ends-mvno-services-in-netherlands--1257401"
+    }
+   ]
+  },
+  {
+   "id": "net-feasa-901-42-1351",
+   "issue": 1351,
+   "codes": [
+    "901 42"
+   ],
+   "type": "iot",
+   "type_tier": "reported",
+   "headline": "Net Feasa, an Irish maritime and container-tracking IoT operator, gets an international network code.",
+   "headline_tiers": [
+    "registry",
+    "operator"
+   ],
+   "claims": [
+    {
+     "t": "registry",
+     "text": "Assigned 901 42 in ITU Operational Bulletin No. 1351, effective 14 October 2026. Code 901 is the ITU's shared code for international mobile services that cross borders, rather than one country's network.",
+     "src": [
+      0
+     ]
+    },
+    {
+     "t": "operator",
+     "text": "Net Feasa describes itself as a GSMA-recognised, licensed mobile network operator providing connectivity \"in challenging environments\". It is based in Dingle, County Kerry, Ireland, with offices in New York, Taipei, Hong Kong and Singapore, and its products track the location, fire safety and security of shipping containers and vessels for maritime and port logistics.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "reported",
+     "text": "The company has also worked with Ireland's agricultural research agency, Teagasc, on IoT sensors for monitoring slurry tanks on farms.",
+     "src": [
+      2
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "ITU Operational Bulletin No. 1351, Amendment No. 67",
+     "outlet": "ITU",
+     "date": "2026-11-01",
+     "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
+    },
+    {
+     "title": "Net Feasa",
+     "outlet": "Net Feasa",
+     "date": null,
+     "url": "https://netfeasa.com"
+    },
+    {
+     "title": "Teagasc to work with Kerry-based firm on digital slurry monitoring",
+     "outlet": "Agriland",
+     "date": null,
+     "url": "https://www.agriland.ie/farming-news/teagasc-to-work-with-kerry-based-firm-on-digital-slurry-monitoring/"
+    }
+   ]
+  },
+  {
+   "id": "simpracy-901-65-1351",
+   "issue": 1351,
+   "codes": [
+    "901 65"
+   ],
+   "headline": "SIMpracy LTD, an Israeli company incorporated in July 2025, gets an international network code.",
+   "headline_tiers": [
+    "registry",
+    "reported"
+   ],
+   "claims": [
+    {
+     "t": "registry",
+     "text": "Assigned 901 65 in ITU Operational Bulletin No. 1351, effective 9 October 2026.",
+     "src": [
+      0
+     ]
+    },
+    {
+     "t": "registry",
+     "text": "The bulletin does not say what SIMpracy LTD does, and no public statement about it was found.",
+     "src": [
+      0
+     ]
+    },
+    {
+     "t": "reported",
+     "text": "Israel's companies register lists SIMpracy Ltd as incorporated on 6 July 2025, registration number 517186300, with a registered address on Yitzhak Sadeh Street, Tel Aviv-Yafo. The register gives no description of its business.",
+     "src": [
+      1
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "ITU Operational Bulletin No. 1351, Amendment No. 67",
+     "outlet": "ITU",
+     "date": "2026-11-01",
+     "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
+    },
+    {
+     "title": "SIMpracy Ltd, company 517186300",
+     "outlet": "KYC Israel",
+     "date": null,
+     "url": "https://www.kycisrael.com/companies/517186300/simpracy-ltd/"
+    }
+   ]
+  },
+  {
+   "id": "e-space-991-04-1351",
+   "issue": 1351,
+   "codes": [
+    "991 04"
+   ],
+   "type": "trial",
+   "type_tier": "stated",
+   "headline": "E-Space's trial international network code comes to an end.",
+   "headline_tiers": [
+    "registry"
+   ],
+   "claims": [
+    {
+     "t": "registry",
+     "text": "Code 991 04, held by E-Space Inc., is withdrawn in ITU Operational Bulletin No. 1351, noted as the end of a temporary assignment for trial on 18 October 2026. MCC 991 is the ITU's code for trials of a proposed new international telecommunication service.",
+     "src": [
+      0
+     ]
+    },
+    {
+     "t": "reported",
+     "text": "E-Space is a satellite communications company founded in February 2022 by Greg Wyler, who earlier founded O3b Networks and co-founded OneWeb. It is based in Toulouse, France, and Arlington, Texas, and is developing a constellation of small satellites designed also to capture orbital debris.",
+     "src": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "registry",
+     "text": "The bulletin does not say what the trial tested, and no public statement about its outcome was found.",
+     "src": [
+      0
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "ITU Operational Bulletin No. 1351, Amendment No. 67",
+     "outlet": "ITU",
+     "date": "2026-11-01",
+     "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
+    },
+    {
+     "title": "E-Space",
+     "outlet": "Wikipedia",
+     "date": null,
+     "url": "https://en.wikipedia.org/wiki/E-Space"
+    },
+    {
+     "title": "OneWeb founder is back with E-Space, another LEO hopeful",
+     "outlet": "Light Reading",
+     "date": "2022-02-07",
+     "url": "https://www.lightreading.com/satellite/oneweb-founder-is-back-with-e-space-another-leo-hopeful/d/d-id/780948"
+    },
+    {
+     "title": "New Greg Wyler startup E-Space raises $50M in funding",
+     "outlet": "SatelliteToday",
+     "date": "2022-02-07",
+     "url": "https://www.satellitetoday.com/finance/2022/02/07/new-greg-wyler-startup-e-space-raises-50m-in-funding/"
+    }
+   ]
   }
  ]
 }

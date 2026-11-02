@@ -551,6 +551,14 @@
     66
    ],
    "entries": 4
+  },
+  {
+   "issue": 1351,
+   "date": "2026-11-01",
+   "amendments": [
+    67
+   ],
+   "entries": 9
   }
  ],
  "entries": [
@@ -8025,6 +8033,144 @@
    "issue": 1350,
    "date": "2026-10-15",
    "amendment": 66
+  },
+  {
+   "country": "Algeria",
+   "op": "SUP",
+   "mcc": "603",
+   "mnc": "07",
+   "note": null,
+   "flags": [],
+   "name": "Algérie Télécom « AT » / WLL / public",
+   "raw": [
+    "Algérie Télécom « AT » / WLL / public"
+   ],
+   "issue": 1351,
+   "date": "2026-11-01",
+   "amendment": 67
+  },
+  {
+   "country": "Algeria",
+   "op": "LIR",
+   "mcc": "603",
+   "mnc": "01",
+   "note": null,
+   "flags": [],
+   "name": "ATM Mobilis S.P.A",
+   "raw": [
+    "ATM Mobilis S.P.A"
+   ],
+   "issue": 1351,
+   "date": "2026-11-01",
+   "amendment": 67
+  },
+  {
+   "country": "Algeria",
+   "op": "LIR",
+   "mcc": "603",
+   "mnc": "02",
+   "note": null,
+   "flags": [],
+   "name": "Optimum Télécom Algérie S.P.A",
+   "raw": [
+    "Optimum Télécom Algérie S.P.A"
+   ],
+   "issue": 1351,
+   "date": "2026-11-01",
+   "amendment": 67
+  },
+  {
+   "country": "Algeria",
+   "op": "LIR",
+   "mcc": "603",
+   "mnc": "03",
+   "note": null,
+   "flags": [],
+   "name": "Wataniya Télécom Algérie S.P.A",
+   "raw": [
+    "Wataniya Télécom Algérie S.P.A"
+   ],
+   "issue": 1351,
+   "date": "2026-11-01",
+   "amendment": 67
+  },
+  {
+   "country": "Algeria",
+   "op": "LIR",
+   "mcc": "603",
+   "mnc": "09",
+   "note": null,
+   "flags": [],
+   "name": "Algérie Télécom S.P.A",
+   "raw": [
+    "Algérie Télécom S.P.A"
+   ],
+   "issue": 1351,
+   "date": "2026-11-01",
+   "amendment": 67
+  },
+  {
+   "country": "Sweden",
+   "op": "ADD",
+   "mcc": "240",
+   "mnc": "19",
+   "note": null,
+   "flags": [],
+   "name": "Hi3G Access AB",
+   "raw": [
+    "Hi3G Access AB"
+   ],
+   "issue": 1351,
+   "date": "2026-11-01",
+   "amendment": 67
+  },
+  {
+   "country": "International Mobile, shared code",
+   "op": "ADD",
+   "mcc": "901",
+   "mnc": "42",
+   "note": null,
+   "flags": [],
+   "name": "Net Feasa Limited",
+   "raw": [
+    "Net Feasa Limited"
+   ],
+   "issue": 1351,
+   "date": "2026-11-01",
+   "amendment": 67
+  },
+  {
+   "country": "International Mobile, shared code",
+   "op": "ADD",
+   "mcc": "901",
+   "mnc": "65",
+   "note": null,
+   "flags": [],
+   "name": "SIMpracy LTD",
+   "raw": [
+    "SIMpracy LTD"
+   ],
+   "issue": 1351,
+   "date": "2026-11-01",
+   "amendment": 67
+  },
+  {
+   "country": "Trial of a proposed new international telecommunication service, shared code",
+   "op": "SUP",
+   "mcc": "991",
+   "mnc": "04",
+   "note": null,
+   "flags": [
+    "multiline"
+   ],
+   "name": "E-Space Inc. (end of temporary assignment for trial on 18 October 2026)",
+   "raw": [
+    "E-Space Inc.",
+    "(end of temporary assignment for trial on 18 October 2026)"
+   ],
+   "issue": 1351,
+   "date": "2026-11-01",
+   "amendment": 67
   }
  ],
  "extra_territorial_lines": [

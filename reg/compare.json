@@ -2,11 +2,11 @@
  "summary": {
   "us_imsi": {
    "country": "United States",
-   "national_assigned": 439,
+   "national_assigned": 440,
    "itu_active": 449,
-   "same": 422,
-   "holder_differs": 9,
-   "national_only": 25,
+   "same": 421,
+   "holder_differs": 10,
+   "national_only": 26,
    "itu_only": 18
   },
   "ca_cnac": {
@@ -10704,7 +10704,7 @@
    "country": "United States",
    "mcc": "314",
    "mnc": "420",
-   "bucket": "same",
+   "bucket": "holder_differs",
    "itu_holder": "Cox Communications, Inc",
    "itu_status": "active",
    "itu_last": {
@@ -10719,7 +10719,7 @@
     "date": "2023-11-15",
     "network": "Cox Communications, Inc"
    },
-   "nat_holder": "Cox Communications, Inc",
+   "nat_holder": "Pending",
    "nat_status": "assigned",
    "nat_date": null,
    "nat_remark": null,
@@ -12127,6 +12127,22 @@
    "registry": "us_imsi",
    "country": "United States",
    "mcc": "316",
+   "mnc": "090",
+   "bucket": "national_only",
+   "itu_holder": null,
+   "itu_status": null,
+   "itu_last": null,
+   "itu_first": null,
+   "nat_holder": "NorthWestern Corporation",
+   "nat_status": "assigned",
+   "nat_date": null,
+   "nat_remark": null,
+   "elsewhere": null
+  },
+  {
+   "registry": "us_imsi",
+   "country": "United States",
+   "mcc": "316",
    "mnc": "700",
    "bucket": "itu_only",
    "itu_holder": "Mile High Networks LLC",
@@ -12631,7 +12647,7 @@
    "nat_holder": "Every-Day Computers Inc.",
    "nat_status": "assigned",
    "nat_date": "2026-01-13",
-   "nat_remark": "Assigned",
+   "nat_remark": "In Service",
    "elsewhere": null
   },
   {

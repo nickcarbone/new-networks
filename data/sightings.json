@@ -628,5 +628,15 @@
   "holder": "Talus Communications",
   "registry": "us_imsi",
   "status": "ahead"
+ },
+ "United States|316 090": {
+  "country": "United States",
+  "mcc": "316",
+  "mnc": "090",
+  "first_seen": "2026-11-02",
+  "nat_date": null,
+  "holder": "NorthWestern Corporation",
+  "registry": "us_imsi",
+  "status": "ahead"
  }
 }
