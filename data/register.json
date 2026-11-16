@@ -8712,6 +8712,22 @@
  },
  {
   "mcc": "248",
+  "mnc": "08",
+  "country": "Estonia",
+  "scope": "geographic",
+  "network": "Signalmover OÜ",
+  "status": "active",
+  "history": [
+   {
+    "event": "assigned",
+    "issue": 1352,
+    "date": "2026-11-15",
+    "network": "Signalmover OÜ"
+   }
+  ]
+ },
+ {
+  "mcc": "248",
   "mnc": "10",
   "country": "Estonia",
   "scope": "geographic",
@@ -30189,12 +30205,18 @@
   "country": "Japan",
   "scope": "geographic",
   "network": "Vroove Inc.",
-  "status": "active",
+  "status": "withdrawn",
   "history": [
    {
     "event": "assigned",
     "issue": 1291,
     "date": "2024-05-01",
+    "network": "Vroove Inc."
+   },
+   {
+    "event": "withdrawn",
+    "issue": 1352,
+    "date": "2026-11-15",
     "network": "Vroove Inc."
    }
   ]
@@ -30282,6 +30304,22 @@
     "issue": 1345,
     "date": "2026-08-01",
     "network": "NTT DOCOMO, INC."
+   }
+  ]
+ },
+ {
+  "mcc": "441",
+  "mnc": "220",
+  "country": "Japan",
+  "scope": "geographic",
+  "network": "SoftBank Corp.",
+  "status": "active",
+  "history": [
+   {
+    "event": "assigned",
+    "issue": 1352,
+    "date": "2026-11-15",
+    "network": "SoftBank Corp."
    }
   ]
  },
@@ -41002,6 +41040,22 @@
     "event": "baseline",
     "issue": 1280,
     "date": "2023-11-15",
+    "network": "Telecomunicaciones Movilnet, C.A."
+   }
+  ]
+ },
+ {
+  "mcc": "734",
+  "mnc": "07",
+  "country": "Venezuela (Bolivarian Republic of)",
+  "scope": "geographic",
+  "network": "Telecomunicaciones Movilnet, C.A.",
+  "status": "active",
+  "history": [
+   {
+    "event": "assigned",
+    "issue": 1352,
+    "date": "2026-11-15",
     "network": "Telecomunicaciones Movilnet, C.A."
    }
   ]

@@ -1,547 +1,768 @@
 {
- "tiers": {
-  "registry": "In the ITU bulletin or a national registry",
-  "operator": "Stated by the operator itself",
-  "reported": "Reported by a named outlet",
-  "inferred": "Inferred, not confirmed by a source"
- },
- "cards": [
-  {
-   "id": "nubicom-paraguay-1350",
-   "issue": 1350,
-   "codes": [
-    "744 07"
-   ],
-   "type": "mno",
-   "type_tier": "inferred",
-   "headline": "Paraguay's second 5G licensee gets a network code two days after its first build deadline.",
-   "headline_tiers": [
-    "registry",
-    "reported"
-   ],
-   "claims": [
-    {
-     "t": "registry",
-     "text": "Assigned 744 07 in No. 1350 of 15 October 2026. It is the first Paraguayan code added to the ITU list since November 2023.",
-     "src": [
-      0
-     ]
-    },
-    {
-     "t": "reported",
-     "text": "NUBICOM is an Argentine internet provider. It won 200 MHz of spectrum in the 3.5 GHz band in Paraguay's first 5G auction, held in 2025, alongside Claro Paraguay.",
-     "src": [
-      1
-     ]
-    },
-    {
-     "t": "reported",
-     "text": "It announced plans for a US$200 million standalone 5G network in Paraguay, working with Ericsson and Nokia.",
-     "src": [
-      2
-     ]
-    },
-    {
-     "t": "reported",
-     "text": "Paraguay's Comptroller General is auditing how the regulator, Conatel, handled the award. A February 2026 report found Conatel had read NUBICOM's documents very flexibly and could not verify the 100,000 subscribers it claimed in Argentina.",
-     "src": [
-      1,
-      3
-     ]
-    },
-    {
-     "t": "reported",
-     "text": "The tender required a first tranche of base stations by 13 October 2026. ABC Color put the minimum at 22 in July and at 20 in October.",
-     "src": [
-      4,
-      5
-     ]
-    },
-    {
-     "t": "reported",
-     "text": "On 13 October Conatel said NUBICOM had met the obligation with 34 base stations, 28 of them in Asunción, but had two subscribers. The Comptroller had not been able to verify the service was working.",
-     "src": [
-      5
-     ]
-    },
-    {
-     "t": "reported",
-     "text": "Conatel also said NUBICOM had asked it for a network code and numbering, although the licence does not oblige it to offer mobile phone service in its first five years.",
-     "src": [
-      5
-     ]
-    },
-    {
-     "t": "reported",
-     "text": "NUBICOM registered the brands Nubi and Ucel with Paraguay's intellectual property office on 30 January 2026.",
-     "src": [
-      6
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "title": "ITU Operational Bulletin No. 1350, Amendment No. 66",
-     "outlet": "ITU",
-     "date": "2026-10-15",
-     "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1350-2026-OAS-PDF-E.pdf"
-    },
-    {
-     "title": "Paraguay evalúa cancelar la licencia 5G de Nubicom mientras avanza la investigación sobre Conatel",
-     "outlet": "TeleSemana",
-     "date": "2026-05-08",
-     "url": "https://www.telesemana.com/blog/2026/05/08/paraguay-evalua-cancelar-la-licencia-5g-de-nubicom-mientras-avanza-la-investigacion-sobre-conatel/"
-    },
-    {
-     "title": "Argentina's Nubicom to invest US$200 million in standalone 5G network in Paraguay",
-     "outlet": "BNamericas",
-     "date": "2025-10-14",
-     "url": "https://www.bnamericas.com/en/features/argentinas-nubicom-to-invest-us200-million-in-standalone-5g-network-in-paraguay"
-    },
-    {
-     "title": "Contraloría confirma irregularidades en la licitación 5G de Paraguay",
-     "outlet": "TeleSemana",
-     "date": "2026-02-25",
-     "url": "https://www.telesemana.com/blog/2026/02/25/contraloria-confirma-irregularidades-en-la-licitacion-5g-de-paraguay-y-expone-el-rol-de-conatel-nubicom-y-copaco/"
-    },
-    {
-     "title": "Nubicom debe desplegar 22 radiobases, al menos, de 5G en octubre",
-     "outlet": "ABC Color",
-     "date": "2026-07-14",
-     "url": "https://www.abc.com.py/economia/2026/07/14/nubicom-debe-desplegar-22-radiobases-al-menos-de-5g-en-octubre-que-hara-conatel-si-incumple/"
-    },
-    {
-     "title": "Conatel da por cumplido el despliegue de Nubicom, pero admite cobertura limitada",
-     "outlet": "ABC Color",
-     "date": "2026-10-13",
-     "url": "https://www.abc.com.py/economia/2026/10/13/conatel-da-por-cumplido-el-despliegue-de-nubicom-pero-admite-cobertura-limitada-y-desconoce-sus-clientes/"
-    },
-    {
-     "title": "Nubicom registra “Nubi” y “Ucel” mientras se dilata informe de Contraloría sobre el 5G",
-     "outlet": "DPL News",
-     "date": "2026-02-19",
-     "url": "https://dplnews.com/paraguay-nubicom-registra-nubi-ucel/"
-    }
-   ]
+  "tiers": {
+    "registry": "In the ITU bulletin or a national registry",
+    "operator": "Stated by the operator itself",
+    "reported": "Reported by a named outlet",
+    "inferred": "Inferred, not confirmed by a source"
   },
-  {
-   "id": "airtel-gabon-1350",
-   "issue": 1350,
-   "codes": [
-    "628 06",
-    "628 03"
-   ],
-   "type": "mno",
-   "type_tier": "reported",
-   "headline": "Airtel Gabon takes a second code, and its first finally drops the Celtel name.",
-   "headline_tiers": [
-    "registry"
-   ],
-   "claims": [
+  "cards": [
     {
-     "t": "registry",
-     "text": "No. 1350 assigned 628 06 to Airtel Gabon S.A. In the same issue, the entry for 628 03 was corrected to Airtel Gabon S.A.; it had read Celtel in the ITU list since at least November 2023.",
-     "src": [
-      0
-     ]
+      "id": "nubicom-paraguay-1350",
+      "issue": 1350,
+      "codes": [
+        "744 07"
+      ],
+      "type": "mno",
+      "type_tier": "inferred",
+      "headline": "Paraguay's second 5G licensee gets a network code two days after its first build deadline.",
+      "headline_tiers": [
+        "registry",
+        "reported"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "Assigned 744 07 in No. 1350 of 15 October 2026. It is the first Paraguayan code added to the ITU list since November 2023.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "NUBICOM is an Argentine internet provider. It won 200 MHz of spectrum in the 3.5 GHz band in Paraguay's first 5G auction, held in 2025, alongside Claro Paraguay.",
+          "src": [
+            1
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "It announced plans for a US$200 million standalone 5G network in Paraguay, working with Ericsson and Nokia.",
+          "src": [
+            2
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "Paraguay's Comptroller General is auditing how the regulator, Conatel, handled the award. A February 2026 report found Conatel had read NUBICOM's documents very flexibly and could not verify the 100,000 subscribers it claimed in Argentina.",
+          "src": [
+            1,
+            3
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "The tender required a first tranche of base stations by 13 October 2026. ABC Color put the minimum at 22 in July and at 20 in October.",
+          "src": [
+            4,
+            5
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "On 13 October Conatel said NUBICOM had met the obligation with 34 base stations, 28 of them in Asunción, but had two subscribers. The Comptroller had not been able to verify the service was working.",
+          "src": [
+            5
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "Conatel also said NUBICOM had asked it for a network code and numbering, although the licence does not oblige it to offer mobile phone service in its first five years.",
+          "src": [
+            5
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "NUBICOM registered the brands Nubi and Ucel with Paraguay's intellectual property office on 30 January 2026.",
+          "src": [
+            6
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1350, Amendment No. 66",
+          "outlet": "ITU",
+          "date": "2026-10-15",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1350-2026-OAS-PDF-E.pdf"
+        },
+        {
+          "title": "Paraguay evalúa cancelar la licencia 5G de Nubicom mientras avanza la investigación sobre Conatel",
+          "outlet": "TeleSemana",
+          "date": "2026-05-08",
+          "url": "https://www.telesemana.com/blog/2026/05/08/paraguay-evalua-cancelar-la-licencia-5g-de-nubicom-mientras-avanza-la-investigacion-sobre-conatel/"
+        },
+        {
+          "title": "Argentina's Nubicom to invest US$200 million in standalone 5G network in Paraguay",
+          "outlet": "BNamericas",
+          "date": "2025-10-14",
+          "url": "https://www.bnamericas.com/en/features/argentinas-nubicom-to-invest-us200-million-in-standalone-5g-network-in-paraguay"
+        },
+        {
+          "title": "Contraloría confirma irregularidades en la licitación 5G de Paraguay",
+          "outlet": "TeleSemana",
+          "date": "2026-02-25",
+          "url": "https://www.telesemana.com/blog/2026/02/25/contraloria-confirma-irregularidades-en-la-licitacion-5g-de-paraguay-y-expone-el-rol-de-conatel-nubicom-y-copaco/"
+        },
+        {
+          "title": "Nubicom debe desplegar 22 radiobases, al menos, de 5G en octubre",
+          "outlet": "ABC Color",
+          "date": "2026-07-14",
+          "url": "https://www.abc.com.py/economia/2026/07/14/nubicom-debe-desplegar-22-radiobases-al-menos-de-5g-en-octubre-que-hara-conatel-si-incumple/"
+        },
+        {
+          "title": "Conatel da por cumplido el despliegue de Nubicom, pero admite cobertura limitada",
+          "outlet": "ABC Color",
+          "date": "2026-10-13",
+          "url": "https://www.abc.com.py/economia/2026/10/13/conatel-da-por-cumplido-el-despliegue-de-nubicom-pero-admite-cobertura-limitada-y-desconoce-sus-clientes/"
+        },
+        {
+          "title": "Nubicom registra “Nubi” y “Ucel” mientras se dilata informe de Contraloría sobre el 5G",
+          "outlet": "DPL News",
+          "date": "2026-02-19",
+          "url": "https://dplnews.com/paraguay-nubicom-registra-nubi-ucel/"
+        }
+      ]
     },
     {
-     "t": "registry",
-     "text": "The bulletin does not say what the new code is for.",
-     "src": [
-      0
-     ]
+      "id": "airtel-gabon-1350",
+      "issue": 1350,
+      "codes": [
+        "628 06",
+        "628 03"
+      ],
+      "type": "mno",
+      "type_tier": "reported",
+      "headline": "Airtel Gabon takes a second code, and its first finally drops the Celtel name.",
+      "headline_tiers": [
+        "registry"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "No. 1350 assigned 628 06 to Airtel Gabon S.A. In the same issue, the entry for 628 03 was corrected to Airtel Gabon S.A.; it had read Celtel in the ITU list since at least November 2023.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "The bulletin does not say what the new code is for.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "Gabon's other codes in the list belong to Libertis, Moov, Usan Gabon and the government network RAG, the Réseau de l'Administration Gabonaise.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "Airtel Gabon is part of Airtel Africa. Bharti Airtel bought Zain's operations in 15 African countries, completing the purchase in June 2010.",
+          "src": [
+            1
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "Context: in January 2025 Airtel Gabon was authorised as the first private operator to build and run its own fixed network, including fibre to the home. Nothing links that licence to the new code.",
+          "src": [
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1350, Amendment No. 66",
+          "outlet": "ITU",
+          "date": "2026-10-15",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1350-2026-OAS-PDF-E.pdf"
+        },
+        {
+          "title": "Airtel Africa",
+          "outlet": "Wikipedia",
+          "date": null,
+          "url": "https://en.wikipedia.org/wiki/Airtel_Africa"
+        },
+        {
+          "title": "Airtel devient le premier opérateur privé autorisé à établir et exploiter un réseau fixe",
+          "outlet": "EcoMatin",
+          "date": "2025-01-09",
+          "url": "https://ecomatin.net/telecommunications-au-gabon-airtel-devient-le-premier-operateur-prive-autorise-a-etablir-et-exploiter-un-reseau-fixe"
+        }
+      ]
     },
     {
-     "t": "registry",
-     "text": "Gabon's other codes in the list belong to Libertis, Moov, Usan Gabon and the government network RAG, the Réseau de l'Administration Gabonaise.",
-     "src": [
-      0
-     ]
+      "id": "airtel-seychelles-1350",
+      "issue": 1350,
+      "codes": [
+        "633 09"
+      ],
+      "type": "mno",
+      "type_tier": "reported",
+      "headline": "Airtel Seychelles adds a second network code.",
+      "headline_tiers": [
+        "registry"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "Assigned 633 09 in No. 1350. The company already held 633 10, which was in the November 2023 list.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "The bulletin does not say what the second code is for, and no public statement about it was found.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "Airtel entered Seychelles by buying Telecom Seychelles in August 2010 for US$62 million; the business is part of Airtel Africa.",
+          "src": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1350, Amendment No. 66",
+          "outlet": "ITU",
+          "date": "2026-10-15",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1350-2026-OAS-PDF-E.pdf"
+        },
+        {
+          "title": "Airtel Africa",
+          "outlet": "Wikipedia",
+          "date": null,
+          "url": "https://en.wikipedia.org/wiki/Airtel_Africa"
+        }
+      ]
     },
     {
-     "t": "reported",
-     "text": "Airtel Gabon is part of Airtel Africa. Bharti Airtel bought Zain's operations in 15 African countries, completing the purchase in June 2010.",
-     "src": [
-      1
-     ]
+      "id": "algerie-telecom-wll-603-07-1351",
+      "issue": 1351,
+      "codes": [
+        "603 07"
+      ],
+      "type": "operator",
+      "type_tier": "stated",
+      "headline": "Algérie Télécom's WLL network code is withdrawn from the ITU register.",
+      "headline_tiers": [
+        "registry"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "Code 603 07, held by Algérie Télécom for its WLL (wireless local loop) service, is withdrawn in ITU Operational Bulletin No. 1351 of 1 November 2026.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "The bulletin does not explain the withdrawal, and no public statement from Algérie Télécom or Algeria's regulator ARPCE was found.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "In the same bulletin, Algérie Télécom's separate LTE Fixe code, 603 09, is relisted under the formal name Algérie Télécom S.P.A., along with the mobile codes of Mobilis, Djezzy and Ooredoo Algeria; none of those four changed holder.",
+          "src": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1351, Amendment No. 67",
+          "outlet": "ITU",
+          "date": "2026-11-01",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
+        }
+      ]
     },
     {
-     "t": "reported",
-     "text": "Context: in January 2025 Airtel Gabon was authorised as the first private operator to build and run its own fixed network, including fibre to the home. Nothing links that licence to the new code.",
-     "src": [
-      2
-     ]
+      "id": "hi3g-sweden-240-19-1351",
+      "issue": 1351,
+      "codes": [
+        "240 19"
+      ],
+      "type": "mno",
+      "type_tier": "reported",
+      "headline": "A Swedish network code once used by Vectone Mobile passes to Hi3G Access AB, operator of the Tre network.",
+      "headline_tiers": [
+        "registry",
+        "reported"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "Code 240 19 is reassigned from \"Vecton Mobile (Sweden) Ltd\" to Hi3G Access AB in ITU Operational Bulletin No. 1351 of 1 November 2026.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "Sweden's regulator, PTS, lists MNC 19 under code 240 as assigned to \"Vectone Mobile (Sweden) Ltd\" by a decision of 15 October 2009, for GSM and UMTS use; this is evidently the holder the ITU bulletin spells \"Vecton Mobile\".",
+          "src": [
+            1
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "Hi3G Access AB is the operating company behind Sweden's \"3\" (Tre) mobile brand, a joint venture between CK Hutchison Holdings (60%) and Investor AB (40%) since 2000.",
+          "src": [
+            2
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "Vectone Mobile is a UK-based group of mobile virtual network operators that has wound down market by market: its Portugal company went into creditors' voluntary liquidation in December 2018, it ended its Netherlands service around 2023, and by December 2023 a rival UK operator said it believed Vectone had recently stopped all UK operations.",
+          "src": [
+            3,
+            4
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "No source specific to Sweden confirming when Vectone Mobile (Sweden) Ltd stopped trading, or why the code moved to Hi3G specifically, was found.",
+          "src": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1351, Amendment No. 67",
+          "outlet": "ITU",
+          "date": "2026-11-01",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
+        },
+        {
+          "title": "Nummerplan för mobilnätskoder (MNC)",
+          "outlet": "PTS (Sweden)",
+          "date": "2024-02-29",
+          "url": "https://www.pts.se/globalassets/startpage/dokument/bransch/telefoni/nummer-och-adressering/tekniska-planer/plan-mnc-rev-2024-02-29.pdf"
+        },
+        {
+          "title": "Tre / Hi3G",
+          "outlet": "Telekområdgivarna",
+          "date": "2025-11-04",
+          "url": "https://telekomradgivarna.se/en/operatorer/tre-hi3g/"
+        },
+        {
+          "title": "Consumers with Vectone Mobile UK numbers face ongoing issues",
+          "outlet": "ISPreview",
+          "date": "2023-12-19",
+          "url": "https://www.ispreview.co.uk/index.php/2023/12/consumers-with-vectone-mobile-uk-numbers-face-ongoing-issues.html"
+        },
+        {
+          "title": "Vectone ends MVNO services in Netherlands",
+          "outlet": "Telecompaper",
+          "date": null,
+          "url": "https://www.telecompaper.com/news/vectone-ends-mvno-services-in-netherlands--1257401"
+        }
+      ]
+    },
+    {
+      "id": "net-feasa-901-42-1351",
+      "issue": 1351,
+      "codes": [
+        "901 42"
+      ],
+      "type": "iot",
+      "type_tier": "reported",
+      "headline": "Net Feasa, an Irish maritime and container-tracking IoT operator, gets an international network code.",
+      "headline_tiers": [
+        "registry",
+        "operator"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "Assigned 901 42 in ITU Operational Bulletin No. 1351, effective 14 October 2026. Code 901 is the ITU's shared code for international mobile services that cross borders, rather than one country's network.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "operator",
+          "text": "Net Feasa describes itself as a GSMA-recognised, licensed mobile network operator providing connectivity \"in challenging environments\". It is based in Dingle, County Kerry, Ireland, with offices in New York, Taipei, Hong Kong and Singapore, and its products track the location, fire safety and security of shipping containers and vessels for maritime and port logistics.",
+          "src": [
+            1
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "The company has also worked with Ireland's agricultural research agency, Teagasc, on IoT sensors for monitoring slurry tanks on farms.",
+          "src": [
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1351, Amendment No. 67",
+          "outlet": "ITU",
+          "date": "2026-11-01",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
+        },
+        {
+          "title": "Net Feasa",
+          "outlet": "Net Feasa",
+          "date": null,
+          "url": "https://netfeasa.com"
+        },
+        {
+          "title": "Teagasc to work with Kerry-based firm on digital slurry monitoring",
+          "outlet": "Agriland",
+          "date": null,
+          "url": "https://www.agriland.ie/farming-news/teagasc-to-work-with-kerry-based-firm-on-digital-slurry-monitoring/"
+        }
+      ]
+    },
+    {
+      "id": "simpracy-901-65-1351",
+      "issue": 1351,
+      "codes": [
+        "901 65"
+      ],
+      "headline": "SIMpracy LTD, an Israeli company incorporated in July 2025, gets an international network code.",
+      "headline_tiers": [
+        "registry",
+        "reported"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "Assigned 901 65 in ITU Operational Bulletin No. 1351, effective 9 October 2026.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "The bulletin does not say what SIMpracy LTD does, and no public statement about it was found.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "Israel's companies register lists SIMpracy Ltd as incorporated on 6 July 2025, registration number 517186300, with a registered address on Yitzhak Sadeh Street, Tel Aviv-Yafo. The register gives no description of its business.",
+          "src": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1351, Amendment No. 67",
+          "outlet": "ITU",
+          "date": "2026-11-01",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
+        },
+        {
+          "title": "SIMpracy Ltd, company 517186300",
+          "outlet": "KYC Israel",
+          "date": null,
+          "url": "https://www.kycisrael.com/companies/517186300/simpracy-ltd/"
+        }
+      ]
+    },
+    {
+      "id": "e-space-991-04-1351",
+      "issue": 1351,
+      "codes": [
+        "991 04"
+      ],
+      "type": "trial",
+      "type_tier": "stated",
+      "headline": "E-Space's trial international network code comes to an end.",
+      "headline_tiers": [
+        "registry"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "Code 991 04, held by E-Space Inc., is withdrawn in ITU Operational Bulletin No. 1351, noted as the end of a temporary assignment for trial on 18 October 2026. MCC 991 is the ITU's code for trials of a proposed new international telecommunication service.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "E-Space is a satellite communications company founded in February 2022 by Greg Wyler, who earlier founded O3b Networks and co-founded OneWeb. It is based in Toulouse, France, and Arlington, Texas, and is developing a constellation of small satellites designed also to capture orbital debris.",
+          "src": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "The bulletin does not say what the trial tested, and no public statement about its outcome was found.",
+          "src": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1351, Amendment No. 67",
+          "outlet": "ITU",
+          "date": "2026-11-01",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
+        },
+        {
+          "title": "E-Space",
+          "outlet": "Wikipedia",
+          "date": null,
+          "url": "https://en.wikipedia.org/wiki/E-Space"
+        },
+        {
+          "title": "OneWeb founder is back with E-Space, another LEO hopeful",
+          "outlet": "Light Reading",
+          "date": "2022-02-07",
+          "url": "https://www.lightreading.com/satellite/oneweb-founder-is-back-with-e-space-another-leo-hopeful/d/d-id/780948"
+        },
+        {
+          "title": "New Greg Wyler startup E-Space raises $50M in funding",
+          "outlet": "SatelliteToday",
+          "date": "2022-02-07",
+          "url": "https://www.satellitetoday.com/finance/2022/02/07/new-greg-wyler-startup-e-space-raises-50m-in-funding/"
+        }
+      ]
+    },
+    {
+      "id": "signalmover-estonia-1352",
+      "issue": 1352,
+      "codes": [
+        "248 08"
+      ],
+      "type": "iot",
+      "type_tier": "reported",
+      "headline": "An Estonian company that delivers alert messages from connected devices gets a network code and two signalling point codes in the same bulletin.",
+      "headline_tiers": [
+        "registry",
+        "reported"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "Assigned 248 08 in ITU Operational Bulletin No. 1352 of 15 November 2026, effective 15 October 2026. The listed contact is Andreas Fink, at an address on Järvevana tee in Tallinn.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "In the same bulletin, Signalmover OÜ was also assigned two International Signalling Point Codes for SS7 signalling, 2-199-2 and 2-199-3, named estp-ee1 and estp-ee2.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "The telecom numbering reference e164.com, in its changelog of 1 November 2026, described Signalmover OÜ as a Tallinn company that delivers critical alert messages from devices to users, and recorded it as holding the Estonian mobile prefix EST-3728237282-MOBILE.",
+          "src": [
+            1
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "Estonia's business register lists Signalmover OÜ, registration number 17575779, as incorporated on 14 August 2026, with Andreas Fink as its sole shareholder, who contributed €1 in share capital, and as a board member from the same date. Fink is also a board member of another Estonian company, Teralink Communications OÜ, registered in October 2026.",
+          "src": [
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1352, Amendment No. 68",
+          "outlet": "ITU",
+          "date": "2026-11-15",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1352-2026-OAS-PDF-E.pdf"
+        },
+        {
+          "title": "Numbering plan update, 1 November 2026",
+          "outlet": "e164.com",
+          "date": "2026-11-01",
+          "url": "https://www.e164.com/changelog/numbering-plan-update-2026-11-01"
+        },
+        {
+          "title": "Andreas Josef Fink, board member overview",
+          "outlet": "Inforegister.ee",
+          "date": null,
+          "url": "https://www.inforegister.ee/en/2529172-ID/"
+        }
+      ]
+    },
+    {
+      "id": "vroove-japan-441-214-1352",
+      "issue": 1352,
+      "codes": [
+        "441 214"
+      ],
+      "headline": "A Japanese network code held by Vroove Inc. for two and a half years is withdrawn, with no reason given.",
+      "headline_tiers": [
+        "registry"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "Code 441 214, assigned to Vroove Inc. in No. 1291 of 1 May 2024, is withdrawn in ITU Operational Bulletin No. 1352 of 15 November 2026, effective 15 October 2026.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "The bulletin does not explain the withdrawal. No public statement from Vroove Inc. was found, and the company could not be identified beyond its ITU listing.",
+          "src": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1352, Amendment No. 68",
+          "outlet": "ITU",
+          "date": "2026-11-15",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1352-2026-OAS-PDF-E.pdf"
+        }
+      ]
+    },
+    {
+      "id": "softbank-japan-441-220-1352",
+      "issue": 1352,
+      "codes": [
+        "441 220"
+      ],
+      "type": "mno",
+      "type_tier": "reported",
+      "headline": "SoftBank Corp. is assigned a new Japanese network code, two and a half years after giving up its previous one under the same country code.",
+      "headline_tiers": [
+        "registry"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "Assigned 441 220 in ITU Operational Bulletin No. 1352 of 15 November 2026, effective 15 October 2026.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "SoftBank Corp. previously held 441 01, surrendered in No. 1291 of 1 May 2024. The bulletin gives no reason for either change.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "SoftBank Corp. is one of Japan's major mobile network operators, grouped with NTT Docomo and KDDI as the country's established \"mobile carriers\".",
+          "src": [
+            1
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "Most other current holders in the 441 200-219 block are small regional or specialist bodies, among them a municipal government, cable-television companies and an electricity utility, rather than nationwide carriers. The bulletin does not say what SoftBank's new code is for.",
+          "src": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1352, Amendment No. 68",
+          "outlet": "ITU",
+          "date": "2026-11-15",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1352-2026-OAS-PDF-E.pdf"
+        },
+        {
+          "title": "SoftBank Corp. (9434) - Company History",
+          "outlet": "the-shashi.com",
+          "date": null,
+          "url": "https://the-shashi.com/en/tse/9434/"
+        }
+      ]
+    },
+    {
+      "id": "movilnet-venezuela-734-07-1352",
+      "issue": 1352,
+      "codes": [
+        "734 07"
+      ],
+      "type": "mno",
+      "type_tier": "reported",
+      "headline": "Movilnet, one of Venezuela's two state-owned telecoms operators, is assigned a second network code; the bulletin does not say why.",
+      "headline_tiers": [
+        "registry",
+        "reported"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "Assigned 734 07 in ITU Operational Bulletin No. 1352 of 15 November 2026, effective 15 October 2026. Movilnet already held 734 06, in the ITU list since at least the November 2023 baseline.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "The bulletin does not explain the new code, and no public statement from Movilnet or Venezuela's regulator, Conatel, about it was found.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "Telecomunicaciones Movilnet, C.A. is one of Venezuela's two state-owned telecommunications operators, alongside the fixed-line operator CANTV.",
+          "src": [
+            1
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "In September 2025, Movilnet won two 50 MHz spectrum blocks in a Conatel auction, reported at US$86.92 million each, described as being for 4G and 5G network expansion. It has also run 5G pilot tests in Caracas, La Guaira and Miranda since 2024. No source links either of these to the new code.",
+          "src": [
+            1,
+            2
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1352, Amendment No. 68",
+          "outlet": "ITU",
+          "date": "2026-11-15",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1352-2026-OAS-PDF-E.pdf"
+        },
+        {
+          "title": "Operadoras estatales CANTV y Movilnet obtienen espectro para 4G y 5G en Venezuela",
+          "outlet": "Mobile Time",
+          "date": "2025-09-11",
+          "url": "https://mobiletime.la/noticias/11/09/2025/cantv-y-movilnet-4g-5g/"
+        },
+        {
+          "title": "Movilnet comienza prueba piloto 5G en La Guaira y Caracas",
+          "outlet": "DPL News",
+          "date": "2024-09-23",
+          "url": "https://dplnews.com/?p=250252"
+        }
+      ]
     }
-   ],
-   "sources": [
-    {
-     "title": "ITU Operational Bulletin No. 1350, Amendment No. 66",
-     "outlet": "ITU",
-     "date": "2026-10-15",
-     "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1350-2026-OAS-PDF-E.pdf"
-    },
-    {
-     "title": "Airtel Africa",
-     "outlet": "Wikipedia",
-     "date": null,
-     "url": "https://en.wikipedia.org/wiki/Airtel_Africa"
-    },
-    {
-     "title": "Airtel devient le premier opérateur privé autorisé à établir et exploiter un réseau fixe",
-     "outlet": "EcoMatin",
-     "date": "2025-01-09",
-     "url": "https://ecomatin.net/telecommunications-au-gabon-airtel-devient-le-premier-operateur-prive-autorise-a-etablir-et-exploiter-un-reseau-fixe"
-    }
-   ]
-  },
-  {
-   "id": "airtel-seychelles-1350",
-   "issue": 1350,
-   "codes": [
-    "633 09"
-   ],
-   "type": "mno",
-   "type_tier": "reported",
-   "headline": "Airtel Seychelles adds a second network code.",
-   "headline_tiers": [
-    "registry"
-   ],
-   "claims": [
-    {
-     "t": "registry",
-     "text": "Assigned 633 09 in No. 1350. The company already held 633 10, which was in the November 2023 list.",
-     "src": [
-      0
-     ]
-    },
-    {
-     "t": "registry",
-     "text": "The bulletin does not say what the second code is for, and no public statement about it was found.",
-     "src": [
-      0
-     ]
-    },
-    {
-     "t": "reported",
-     "text": "Airtel entered Seychelles by buying Telecom Seychelles in August 2010 for US$62 million; the business is part of Airtel Africa.",
-     "src": [
-      1
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "title": "ITU Operational Bulletin No. 1350, Amendment No. 66",
-     "outlet": "ITU",
-     "date": "2026-10-15",
-     "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1350-2026-OAS-PDF-E.pdf"
-    },
-    {
-     "title": "Airtel Africa",
-     "outlet": "Wikipedia",
-     "date": null,
-     "url": "https://en.wikipedia.org/wiki/Airtel_Africa"
-    }
-   ]
-  },
-  {
-   "id": "algerie-telecom-wll-603-07-1351",
-   "issue": 1351,
-   "codes": [
-    "603 07"
-   ],
-   "type": "operator",
-   "type_tier": "stated",
-   "headline": "Algérie Télécom's WLL network code is withdrawn from the ITU register.",
-   "headline_tiers": [
-    "registry"
-   ],
-   "claims": [
-    {
-     "t": "registry",
-     "text": "Code 603 07, held by Algérie Télécom for its WLL (wireless local loop) service, is withdrawn in ITU Operational Bulletin No. 1351 of 1 November 2026.",
-     "src": [
-      0
-     ]
-    },
-    {
-     "t": "registry",
-     "text": "The bulletin does not explain the withdrawal, and no public statement from Algérie Télécom or Algeria's regulator ARPCE was found.",
-     "src": [
-      0
-     ]
-    },
-    {
-     "t": "registry",
-     "text": "In the same bulletin, Algérie Télécom's separate LTE Fixe code, 603 09, is relisted under the formal name Algérie Télécom S.P.A., along with the mobile codes of Mobilis, Djezzy and Ooredoo Algeria; none of those four changed holder.",
-     "src": [
-      0
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "title": "ITU Operational Bulletin No. 1351, Amendment No. 67",
-     "outlet": "ITU",
-     "date": "2026-11-01",
-     "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
-    }
-   ]
-  },
-  {
-   "id": "hi3g-sweden-240-19-1351",
-   "issue": 1351,
-   "codes": [
-    "240 19"
-   ],
-   "type": "mno",
-   "type_tier": "reported",
-   "headline": "A Swedish network code once used by Vectone Mobile passes to Hi3G Access AB, operator of the Tre network.",
-   "headline_tiers": [
-    "registry",
-    "reported"
-   ],
-   "claims": [
-    {
-     "t": "registry",
-     "text": "Code 240 19 is reassigned from \"Vecton Mobile (Sweden) Ltd\" to Hi3G Access AB in ITU Operational Bulletin No. 1351 of 1 November 2026.",
-     "src": [
-      0
-     ]
-    },
-    {
-     "t": "registry",
-     "text": "Sweden's regulator, PTS, lists MNC 19 under code 240 as assigned to \"Vectone Mobile (Sweden) Ltd\" by a decision of 15 October 2009, for GSM and UMTS use; this is evidently the holder the ITU bulletin spells \"Vecton Mobile\".",
-     "src": [
-      1
-     ]
-    },
-    {
-     "t": "reported",
-     "text": "Hi3G Access AB is the operating company behind Sweden's \"3\" (Tre) mobile brand, a joint venture between CK Hutchison Holdings (60%) and Investor AB (40%) since 2000.",
-     "src": [
-      2
-     ]
-    },
-    {
-     "t": "reported",
-     "text": "Vectone Mobile is a UK-based group of mobile virtual network operators that has wound down market by market: its Portugal company went into creditors' voluntary liquidation in December 2018, it ended its Netherlands service around 2023, and by December 2023 a rival UK operator said it believed Vectone had recently stopped all UK operations.",
-     "src": [
-      3,
-      4
-     ]
-    },
-    {
-     "t": "registry",
-     "text": "No source specific to Sweden confirming when Vectone Mobile (Sweden) Ltd stopped trading, or why the code moved to Hi3G specifically, was found.",
-     "src": [
-      0
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "title": "ITU Operational Bulletin No. 1351, Amendment No. 67",
-     "outlet": "ITU",
-     "date": "2026-11-01",
-     "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
-    },
-    {
-     "title": "Nummerplan för mobilnätskoder (MNC)",
-     "outlet": "PTS (Sweden)",
-     "date": "2024-02-29",
-     "url": "https://www.pts.se/globalassets/startpage/dokument/bransch/telefoni/nummer-och-adressering/tekniska-planer/plan-mnc-rev-2024-02-29.pdf"
-    },
-    {
-     "title": "Tre / Hi3G",
-     "outlet": "Telekområdgivarna",
-     "date": "2025-11-04",
-     "url": "https://telekomradgivarna.se/en/operatorer/tre-hi3g/"
-    },
-    {
-     "title": "Consumers with Vectone Mobile UK numbers face ongoing issues",
-     "outlet": "ISPreview",
-     "date": "2023-12-19",
-     "url": "https://www.ispreview.co.uk/index.php/2023/12/consumers-with-vectone-mobile-uk-numbers-face-ongoing-issues.html"
-    },
-    {
-     "title": "Vectone ends MVNO services in Netherlands",
-     "outlet": "Telecompaper",
-     "date": null,
-     "url": "https://www.telecompaper.com/news/vectone-ends-mvno-services-in-netherlands--1257401"
-    }
-   ]
-  },
-  {
-   "id": "net-feasa-901-42-1351",
-   "issue": 1351,
-   "codes": [
-    "901 42"
-   ],
-   "type": "iot",
-   "type_tier": "reported",
-   "headline": "Net Feasa, an Irish maritime and container-tracking IoT operator, gets an international network code.",
-   "headline_tiers": [
-    "registry",
-    "operator"
-   ],
-   "claims": [
-    {
-     "t": "registry",
-     "text": "Assigned 901 42 in ITU Operational Bulletin No. 1351, effective 14 October 2026. Code 901 is the ITU's shared code for international mobile services that cross borders, rather than one country's network.",
-     "src": [
-      0
-     ]
-    },
-    {
-     "t": "operator",
-     "text": "Net Feasa describes itself as a GSMA-recognised, licensed mobile network operator providing connectivity \"in challenging environments\". It is based in Dingle, County Kerry, Ireland, with offices in New York, Taipei, Hong Kong and Singapore, and its products track the location, fire safety and security of shipping containers and vessels for maritime and port logistics.",
-     "src": [
-      1
-     ]
-    },
-    {
-     "t": "reported",
-     "text": "The company has also worked with Ireland's agricultural research agency, Teagasc, on IoT sensors for monitoring slurry tanks on farms.",
-     "src": [
-      2
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "title": "ITU Operational Bulletin No. 1351, Amendment No. 67",
-     "outlet": "ITU",
-     "date": "2026-11-01",
-     "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
-    },
-    {
-     "title": "Net Feasa",
-     "outlet": "Net Feasa",
-     "date": null,
-     "url": "https://netfeasa.com"
-    },
-    {
-     "title": "Teagasc to work with Kerry-based firm on digital slurry monitoring",
-     "outlet": "Agriland",
-     "date": null,
-     "url": "https://www.agriland.ie/farming-news/teagasc-to-work-with-kerry-based-firm-on-digital-slurry-monitoring/"
-    }
-   ]
-  },
-  {
-   "id": "simpracy-901-65-1351",
-   "issue": 1351,
-   "codes": [
-    "901 65"
-   ],
-   "headline": "SIMpracy LTD, an Israeli company incorporated in July 2025, gets an international network code.",
-   "headline_tiers": [
-    "registry",
-    "reported"
-   ],
-   "claims": [
-    {
-     "t": "registry",
-     "text": "Assigned 901 65 in ITU Operational Bulletin No. 1351, effective 9 October 2026.",
-     "src": [
-      0
-     ]
-    },
-    {
-     "t": "registry",
-     "text": "The bulletin does not say what SIMpracy LTD does, and no public statement about it was found.",
-     "src": [
-      0
-     ]
-    },
-    {
-     "t": "reported",
-     "text": "Israel's companies register lists SIMpracy Ltd as incorporated on 6 July 2025, registration number 517186300, with a registered address on Yitzhak Sadeh Street, Tel Aviv-Yafo. The register gives no description of its business.",
-     "src": [
-      1
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "title": "ITU Operational Bulletin No. 1351, Amendment No. 67",
-     "outlet": "ITU",
-     "date": "2026-11-01",
-     "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
-    },
-    {
-     "title": "SIMpracy Ltd, company 517186300",
-     "outlet": "KYC Israel",
-     "date": null,
-     "url": "https://www.kycisrael.com/companies/517186300/simpracy-ltd/"
-    }
-   ]
-  },
-  {
-   "id": "e-space-991-04-1351",
-   "issue": 1351,
-   "codes": [
-    "991 04"
-   ],
-   "type": "trial",
-   "type_tier": "stated",
-   "headline": "E-Space's trial international network code comes to an end.",
-   "headline_tiers": [
-    "registry"
-   ],
-   "claims": [
-    {
-     "t": "registry",
-     "text": "Code 991 04, held by E-Space Inc., is withdrawn in ITU Operational Bulletin No. 1351, noted as the end of a temporary assignment for trial on 18 October 2026. MCC 991 is the ITU's code for trials of a proposed new international telecommunication service.",
-     "src": [
-      0
-     ]
-    },
-    {
-     "t": "reported",
-     "text": "E-Space is a satellite communications company founded in February 2022 by Greg Wyler, who earlier founded O3b Networks and co-founded OneWeb. It is based in Toulouse, France, and Arlington, Texas, and is developing a constellation of small satellites designed also to capture orbital debris.",
-     "src": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "t": "registry",
-     "text": "The bulletin does not say what the trial tested, and no public statement about its outcome was found.",
-     "src": [
-      0
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "title": "ITU Operational Bulletin No. 1351, Amendment No. 67",
-     "outlet": "ITU",
-     "date": "2026-11-01",
-     "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
-    },
-    {
-     "title": "E-Space",
-     "outlet": "Wikipedia",
-     "date": null,
-     "url": "https://en.wikipedia.org/wiki/E-Space"
-    },
-    {
-     "title": "OneWeb founder is back with E-Space, another LEO hopeful",
-     "outlet": "Light Reading",
-     "date": "2022-02-07",
-     "url": "https://www.lightreading.com/satellite/oneweb-founder-is-back-with-e-space-another-leo-hopeful/d/d-id/780948"
-    },
-    {
-     "title": "New Greg Wyler startup E-Space raises $50M in funding",
-     "outlet": "SatelliteToday",
-     "date": "2022-02-07",
-     "url": "https://www.satellitetoday.com/finance/2022/02/07/new-greg-wyler-startup-e-space-raises-50m-in-funding/"
-    }
-   ]
-  }
- ]
+  ]
 }

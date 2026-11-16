@@ -10309,6 +10309,25 @@
   },
   {
    "mcc": "248",
+   "mnc": "08",
+   "country": "Estonia",
+   "scope": "geographic",
+   "network": "Signalmover OÜ",
+   "status": "active",
+   "history": [
+    {
+     "event": "assigned",
+     "issue": 1352,
+     "date": "2026-11-15",
+     "network": "Signalmover OÜ"
+    }
+   ],
+   "type": "unclassified",
+   "type_tier": null,
+   "type_basis": null
+  },
+  {
+   "mcc": "248",
    "mnc": "10",
    "country": "Estonia",
    "scope": "geographic",
@@ -35680,12 +35699,18 @@
    "country": "Japan",
    "scope": "geographic",
    "network": "Vroove Inc.",
-   "status": "active",
+   "status": "withdrawn",
    "history": [
     {
      "event": "assigned",
      "issue": 1291,
      "date": "2024-05-01",
+     "network": "Vroove Inc."
+    },
+    {
+     "event": "withdrawn",
+     "issue": 1352,
+     "date": "2026-11-15",
      "network": "Vroove Inc."
     }
    ],
@@ -35793,6 +35818,25 @@
    "type": "mno",
    "type_tier": "inferred",
    "type_basis": "known holder: ntt docomo"
+  },
+  {
+   "mcc": "441",
+   "mnc": "220",
+   "country": "Japan",
+   "scope": "geographic",
+   "network": "SoftBank Corp.",
+   "status": "active",
+   "history": [
+    {
+     "event": "assigned",
+     "issue": 1352,
+     "date": "2026-11-15",
+     "network": "SoftBank Corp."
+    }
+   ],
+   "type": "mno",
+   "type_tier": "inferred",
+   "type_basis": "known holder: softbank"
   },
   {
    "mcc": "450",
@@ -48434,6 +48478,25 @@
      "event": "baseline",
      "issue": 1280,
      "date": "2023-11-15",
+     "network": "Telecomunicaciones Movilnet, C.A."
+    }
+   ],
+   "type": "operator",
+   "type_tier": "name",
+   "type_basis": "holder name describes a public telecoms operator; MNO or MVNO not determined"
+  },
+  {
+   "mcc": "734",
+   "mnc": "07",
+   "country": "Venezuela (Bolivarian Republic of)",
+   "scope": "geographic",
+   "network": "Telecomunicaciones Movilnet, C.A.",
+   "status": "active",
+   "history": [
+    {
+     "event": "assigned",
+     "issue": 1352,
+     "date": "2026-11-15",
      "network": "Telecomunicaciones Movilnet, C.A."
     }
    ],

@@ -175,9 +175,52 @@
   ],
   "1351": [
    67
+  ],
+  "1352": [
+   68
   ]
  },
  "entries": [
+  {
+   "issue": 1352,
+   "amendment": 68,
+   "country": "Estonia",
+   "op": "ADD",
+   "mcc": "248",
+   "mnc": "08",
+   "name": "Signalmover OÜ",
+   "note": null
+  },
+  {
+   "issue": 1352,
+   "amendment": 68,
+   "country": "Japan",
+   "op": "SUP",
+   "mcc": "441",
+   "mnc": "214",
+   "name": "Vroove Inc.",
+   "note": null
+  },
+  {
+   "issue": 1352,
+   "amendment": 68,
+   "country": "Japan",
+   "op": "ADD",
+   "mcc": "441",
+   "mnc": "220",
+   "name": "SoftBank Corp.",
+   "note": null
+  },
+  {
+   "issue": 1352,
+   "amendment": 68,
+   "country": "Venezuela (Bolivarian Republic of)",
+   "op": "ADD",
+   "mcc": "734",
+   "mnc": "07",
+   "name": "Telecomunicaciones Movilnet, C.A.",
+   "note": null
+  },
   {
    "issue": 1351,
    "amendment": 67,

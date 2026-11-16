@@ -29,18 +29,19 @@
   },
   "de_bnetza": {
    "country": "Germany",
-   "national_assigned": 34,
+   "national_assigned": 35,
    "itu_active": 34,
    "same": 33,
-   "holder_differs": 1
+   "holder_differs": 1,
+   "national_only": 1
   },
   "hk_ofca": {
    "country": "Hong Kong, China",
-   "national_assigned": 55,
+   "national_assigned": 56,
    "itu_active": 53,
    "same": 52,
    "holder_differs": 1,
-   "national_only": 2
+   "national_only": 3
   },
   "fi_traficom": {
    "country": "Finland",
@@ -16588,6 +16589,22 @@
    "registry": "de_bnetza",
    "country": "Germany",
    "mcc": "262",
+   "mnc": "27",
+   "bucket": "national_only",
+   "itu_holder": null,
+   "itu_status": null,
+   "itu_last": null,
+   "itu_first": null,
+   "nat_holder": "interactive digital media GmbH",
+   "nat_status": "assigned",
+   "nat_date": null,
+   "nat_remark": null,
+   "elsewhere": null
+  },
+  {
+   "registry": "de_bnetza",
+   "country": "Germany",
+   "mcc": "262",
    "mnc": "42",
    "bucket": "same",
    "itu_holder": "Vodafone GmbH",
@@ -18003,6 +18020,22 @@
    "registry": "hk_ofca",
    "country": "Hong Kong, China",
    "mcc": "454",
+   "mnc": "385",
+   "bucket": "national_only",
+   "itu_holder": null,
+   "itu_status": null,
+   "itu_last": null,
+   "itu_first": null,
+   "nat_holder": "WeiTaiGe Technology Co., Limited 维太格香港科技有限公司",
+   "nat_status": "assigned",
+   "nat_date": null,
+   "nat_remark": "Public Mobile Networks 公共无线电系统 · MVNO",
+   "elsewhere": null
+  },
+  {
+   "registry": "hk_ofca",
+   "country": "Hong Kong, China",
+   "mcc": "454",
    "mnc": "390",
    "bucket": "same",
    "itu_holder": "Government use",
@@ -18385,7 +18418,7 @@
    },
    "nat_holder": "Nokia Solutions and Networks Oy",
    "nat_status": "assigned",
-   "nat_date": "2023-10-31",
+   "nat_date": "2026-11-03",
    "nat_remark": null,
    "elsewhere": null
   },
@@ -18411,7 +18444,7 @@
    },
    "nat_holder": "Nokia Solutions and Networks Oy",
    "nat_status": "assigned",
-   "nat_date": "2023-10-31",
+   "nat_date": "2026-11-03",
    "nat_remark": null,
    "elsewhere": null
   },
@@ -18437,7 +18470,7 @@
    },
    "nat_holder": "Nokia Solutions and Networks Oy",
    "nat_status": "assigned",
-   "nat_date": "2023-10-31",
+   "nat_date": "2026-11-03",
    "nat_remark": null,
    "elsewhere": null
   },
@@ -19095,7 +19128,7 @@
    },
    "nat_holder": "Nokia Solutions and Networks Oy",
    "nat_status": "assigned",
-   "nat_date": "2023-10-31",
+   "nat_date": "2026-11-03",
    "nat_remark": null,
    "elsewhere": null
   },
@@ -19147,7 +19180,7 @@
    },
    "nat_holder": "Nokia Solutions and Networks Oy",
    "nat_status": "assigned",
-   "nat_date": "2023-10-31",
+   "nat_date": "2026-11-03",
    "nat_remark": null,
    "elsewhere": null
   },
@@ -20524,7 +20557,7 @@
    "country": "Germany",
    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/IMSI/DL/imsi_zugbloecke.html",
    "method": "direct download (PDF)",
-   "as_of": "2026-08-03"
+   "as_of": "2026-11-12"
   },
   "hk_ofca": {
    "name": "OFCA, Assignment of Mobile Network Code (DATA.GOV.HK)",

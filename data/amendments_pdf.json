@@ -559,6 +559,14 @@
     67
    ],
    "entries": 9
+  },
+  {
+   "issue": 1352,
+   "date": "2026-11-15",
+   "amendments": [
+    68
+   ],
+   "entries": 4
   }
  ],
  "entries": [
@@ -8171,6 +8179,66 @@
    "issue": 1351,
    "date": "2026-11-01",
    "amendment": 67
+  },
+  {
+   "country": "Estonia",
+   "op": "ADD",
+   "mcc": "248",
+   "mnc": "08",
+   "note": null,
+   "flags": [],
+   "name": "Signalmover OÜ",
+   "raw": [
+    "Signalmover OÜ"
+   ],
+   "issue": 1352,
+   "date": "2026-11-15",
+   "amendment": 68
+  },
+  {
+   "country": "Japan",
+   "op": "SUP",
+   "mcc": "441",
+   "mnc": "214",
+   "note": null,
+   "flags": [],
+   "name": "Vroove Inc.",
+   "raw": [
+    "Vroove Inc."
+   ],
+   "issue": 1352,
+   "date": "2026-11-15",
+   "amendment": 68
+  },
+  {
+   "country": "Japan",
+   "op": "ADD",
+   "mcc": "441",
+   "mnc": "220",
+   "note": null,
+   "flags": [],
+   "name": "SoftBank Corp.",
+   "raw": [
+    "SoftBank Corp."
+   ],
+   "issue": 1352,
+   "date": "2026-11-15",
+   "amendment": 68
+  },
+  {
+   "country": "Venezuela (Bolivarian Republic of)",
+   "op": "ADD",
+   "mcc": "734",
+   "mnc": "07",
+   "note": null,
+   "flags": [],
+   "name": "Telecomunicaciones Movilnet, C.A.",
+   "raw": [
+    "Telecomunicaciones Movilnet, C.A."
+   ],
+   "issue": 1352,
+   "date": "2026-11-15",
+   "amendment": 68
   }
  ],
  "extra_territorial_lines": [

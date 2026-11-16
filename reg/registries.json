@@ -7444,6 +7444,16 @@
    "registry": "de_bnetza",
    "country": "Germany",
    "mcc": "262",
+   "mnc": "27",
+   "holder": "interactive digital media GmbH",
+   "status": "assigned",
+   "date": null,
+   "remark": null
+  },
+  {
+   "registry": "de_bnetza",
+   "country": "Germany",
+   "mcc": "262",
    "mnc": "42",
    "holder": "Vodafone GmbH",
    "status": "assigned",
@@ -8116,12 +8126,12 @@
    "registry": "hk_ofca",
    "country": "Hong Kong, China",
    "mcc": "454",
-   "holder": null,
-   "status": "free",
+   "holder": "WeiTaiGe Technology Co., Limited 维太格香港科技有限公司",
+   "status": "assigned",
    "date": null,
-   "remark": "Mobile Networks 无线电系统",
+   "remark": "Public Mobile Networks 公共无线电系统 · MVNO",
    "mnc": "385",
-   "raw_code": "385 - 389"
+   "raw_code": "385"
   },
   {
    "registry": "hk_ofca",
@@ -8132,7 +8142,7 @@
    "date": null,
    "remark": "Mobile Networks 无线电系统",
    "mnc": "386",
-   "raw_code": "385 - 389"
+   "raw_code": "386 - 389"
   },
   {
    "registry": "hk_ofca",
@@ -8143,7 +8153,7 @@
    "date": null,
    "remark": "Mobile Networks 无线电系统",
    "mnc": "387",
-   "raw_code": "385 - 389"
+   "raw_code": "386 - 389"
   },
   {
    "registry": "hk_ofca",
@@ -8154,7 +8164,7 @@
    "date": null,
    "remark": "Mobile Networks 无线电系统",
    "mnc": "388",
-   "raw_code": "385 - 389"
+   "raw_code": "386 - 389"
   },
   {
    "registry": "hk_ofca",
@@ -8165,7 +8175,7 @@
    "date": null,
    "remark": "Mobile Networks 无线电系统",
    "mnc": "389",
-   "raw_code": "385 - 389"
+   "raw_code": "386 - 389"
   },
   {
    "registry": "hk_ofca",
@@ -8874,7 +8884,7 @@
    "mnc": "07",
    "holder": "Nokia Solutions and Networks Oy",
    "status": "assigned",
-   "date": "2023-10-31",
+   "date": "2026-11-03",
    "remark": null
   },
   {
@@ -8884,7 +8894,7 @@
    "mnc": "08",
    "holder": "Nokia Solutions and Networks Oy",
    "status": "assigned",
-   "date": "2023-10-31",
+   "date": "2026-11-03",
    "remark": null
   },
   {
@@ -8894,7 +8904,7 @@
    "mnc": "09",
    "holder": "Nokia Solutions and Networks Oy",
    "status": "assigned",
-   "date": "2023-10-31",
+   "date": "2026-11-03",
    "remark": null
   },
   {
@@ -9114,7 +9124,7 @@
    "mnc": "38",
    "holder": "Nokia Solutions and Networks Oy",
    "status": "assigned",
-   "date": "2023-10-31",
+   "date": "2026-11-03",
    "remark": null
   },
   {
@@ -9124,7 +9134,7 @@
    "mnc": "40",
    "holder": "Nokia Solutions and Networks Oy",
    "status": "assigned",
-   "date": "2023-10-31",
+   "date": "2026-11-03",
    "remark": null
   },
   {
@@ -11690,7 +11700,7 @@
    "country": "Germany",
    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/IMSI/DL/imsi_zugbloecke.html",
    "method": "direct download (PDF)",
-   "as_of": "2026-08-03"
+   "as_of": "2026-11-12"
   },
   "hk_ofca": {
    "name": "OFCA, Assignment of Mobile Network Code (DATA.GOV.HK)",

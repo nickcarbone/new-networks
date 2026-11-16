@@ -229,6 +229,16 @@
   "registry": "fi_traficom",
   "status": "ahead"
  },
+ "Germany|262 27": {
+  "country": "Germany",
+  "mcc": "262",
+  "mnc": "27",
+  "first_seen": "2026-11-16",
+  "nat_date": null,
+  "holder": "interactive digital media GmbH",
+  "registry": "de_bnetza",
+  "status": "ahead"
+ },
  "Hong Kong, China|454 381": {
   "country": "Hong Kong, China",
   "mcc": "454",
@@ -246,6 +256,16 @@
   "first_seen": "2026-10-19",
   "nat_date": null,
   "holder": "China Mobile International Limited 中国移动国际有限公司",
+  "registry": "hk_ofca",
+  "status": "ahead"
+ },
+ "Hong Kong, China|454 385": {
+  "country": "Hong Kong, China",
+  "mcc": "454",
+  "mnc": "385",
+  "first_seen": "2026-11-16",
+  "nat_date": null,
+  "holder": "WeiTaiGe Technology Co., Limited 维太格香港科技有限公司",
   "registry": "hk_ofca",
   "status": "ahead"
  },
