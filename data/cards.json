@@ -763,6 +763,196 @@
           "url": "https://dplnews.com/?p=250252"
         }
       ]
+    },
+    {
+      "id": "one-albania-albania-1353",
+      "issue": 1353,
+      "codes": [
+        "276 04",
+        "276 01",
+        "276 03"
+      ],
+      "type": "mno",
+      "type_tier": "reported",
+      "headline": "ONE Albania is assigned a new network code, and two more it already held are brought up to date from the names of the companies that merged to form it.",
+      "headline_tiers": [
+        "registry",
+        "reported"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "ITU Operational Bulletin No. 1353 of 1 December 2026 assigns 276 04 to ONE ALBANIA sh.a. In the same issue, the holder of 276 01 is updated from ONE TELECOMMUNICATIONS sh.a, and the holder of 276 03 from ALBTELECOM sh.a., both to ONE ALBANIA sh.a. Both had carried their old names in the ITU list since at least the November 2023 baseline.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "ONE Albania was formed by the legal merger of ALBtelecom, Albania's fixed-line incumbent, and ONE Telecommunications, its mobile operator, both owned by the Hungarian group 4iG. Joint management was appointed in mid-2022, the first combined products launched that September, and the merged company, ONE Albania sh.a, was registered at the start of 2023.",
+          "src": [
+            1
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "The bulletin does not explain the new code. Albania's other geographic code under 276, held by Vodafone Albania, had its own holder name updated in the same issue, from \"Vodafone Albania\" to \"VODAFONE ALBANIA sh.a\"; that is a change of style, not of holder, so it is not treated as a separate change here.",
+          "src": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1353, Amendment No. 69",
+          "outlet": "ITU",
+          "date": "2026-12-01",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1353-2026-OAS-PDF-E.pdf"
+        },
+        {
+          "title": "4iG completes fusion of Albanian service providers",
+          "outlet": "DigitalTVEurope",
+          "date": "2023-01-06",
+          "url": "https://digitaltveurope.com/2023/01/06/4ig-completes-fusion-of-albanian-service-providers"
+        }
+      ]
+    },
+    {
+      "id": "vodafone-espana-214-33-1353",
+      "issue": 1353,
+      "codes": [
+        "214 33"
+      ],
+      "type": "mno",
+      "type_tier": "name",
+      "headline": "Vodafone España is assigned a new network code; the bulletin does not say why.",
+      "headline_tiers": [
+        "registry"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "Assigned 214 33 to VODAFONE ESPAÑA, S.A.U. in ITU Operational Bulletin No. 1353 of 1 December 2026, Amendment No. 69.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "The bulletin does not explain the new code, and no public statement from Vodafone España about it was found. Vodafone España already holds several other codes under 214, including 214 01.",
+          "src": [
+            0
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1353, Amendment No. 69",
+          "outlet": "ITU",
+          "date": "2026-12-01",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1353-2026-OAS-PDF-E.pdf"
+        }
+      ]
+    },
+    {
+      "id": "generalitat-valenciana-214-708-1353",
+      "issue": 1353,
+      "codes": [
+        "214 708"
+      ],
+      "type": "government",
+      "type_tier": "name",
+      "headline": "The regional government of Valencia, Spain, is assigned a network code; the bulletin does not say what it is for.",
+      "headline_tiers": [
+        "registry"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "Assigned 214 708 to GENERALITAT VALENCIANA, the regional government of the Comunitat Valenciana, in ITU Operational Bulletin No. 1353 of 1 December 2026, Amendment No. 69.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "The bulletin does not explain the code, and no public statement from the Generalitat Valenciana about it was found.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "inferred",
+          "text": "The Generalitat Valenciana has recently tested 5G for emergency communications, under a project called 5G Emergencias, run with the regional emergency and public-works agencies and tested in 2026 with EU recovery funding. That project is described as working alongside the existing TETRA-based emergency network rather than replacing it, and nothing found ties it to this specific code.",
+          "src": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1353, Amendment No. 69",
+          "outlet": "ITU",
+          "date": "2026-12-01",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1353-2026-OAS-PDF-E.pdf"
+        },
+        {
+          "title": "iTEAM takes part in the definition and validation of all the technical tests of the Generalitat's 5G Emergencies project",
+          "outlet": "iTEAM (Universitat Politècnica de València)",
+          "date": "2026-02-23",
+          "url": "https://www.iteam.upv.es/?p=7931"
+        }
+      ]
+    },
+    {
+      "id": "simba-telecom-singapore-901-13-1353",
+      "issue": 1353,
+      "codes": [
+        "901 13"
+      ],
+      "type": "mno",
+      "type_tier": "reported",
+      "headline": "SIMBA Telecom, a Singaporean mobile network operator, is assigned an international network code; the bulletin does not say why.",
+      "headline_tiers": [
+        "registry"
+      ],
+      "claims": [
+        {
+          "t": "registry",
+          "text": "SIMBA Telecom Pte. Ltd. is assigned mobile network code 901 13, under the shared international mobile country code 901, with a stated assignment date of 6 November 2026. It is published in ITU Operational Bulletin No. 1353 of 1 December 2026. The same issue separately assigns SIMBA Telecom a three-digit identification code, +882 530, under the shared country code 882 for international networks, also dated 6 November 2026.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "registry",
+          "text": "The bulletin does not explain either assignment, and no public statement from SIMBA Telecom about them was found.",
+          "src": [
+            0
+          ]
+        },
+        {
+          "t": "reported",
+          "text": "SIMBA Telecom Pte Ltd, formerly TPG Singapore, is a full facilities-based mobile network operator in Singapore, holding its own spectrum rather than operating as a virtual network. It launched commercial service in March 2020 and rebranded to SIMBA in April 2022.",
+          "src": [
+            1
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "ITU Operational Bulletin No. 1353, Amendment No. 69",
+          "outlet": "ITU",
+          "date": "2026-12-01",
+          "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1353-2026-OAS-PDF-E.pdf"
+        },
+        {
+          "title": "Simba Telecom",
+          "outlet": "Wikipedia",
+          "date": null,
+          "url": "https://en.wikipedia.org/wiki/Simba_Telecom"
+        }
+      ]
     }
   ]
 }

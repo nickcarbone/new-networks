@@ -567,6 +567,14 @@
     68
    ],
    "entries": 4
+  },
+  {
+   "issue": 1353,
+   "date": "2026-12-01",
+   "amendments": [
+    69
+   ],
+   "entries": 7
   }
  ],
  "entries": [
@@ -8239,6 +8247,111 @@
    "issue": 1352,
    "date": "2026-11-15",
    "amendment": 68
+  },
+  {
+   "country": "Albania",
+   "op": "ADD",
+   "mcc": "276",
+   "mnc": "04",
+   "note": null,
+   "flags": [],
+   "name": "ONE ALBANIA sh.a",
+   "raw": [
+    "ONE ALBANIA sh.a"
+   ],
+   "issue": 1353,
+   "date": "2026-12-01",
+   "amendment": 69
+  },
+  {
+   "country": "Albania",
+   "op": "LIR",
+   "mcc": "276",
+   "mnc": "01",
+   "note": null,
+   "flags": [],
+   "name": "ONE ALBANIA sh.a",
+   "raw": [
+    "ONE ALBANIA sh.a"
+   ],
+   "issue": 1353,
+   "date": "2026-12-01",
+   "amendment": 69
+  },
+  {
+   "country": "Albania",
+   "op": "LIR",
+   "mcc": "276",
+   "mnc": "02",
+   "note": null,
+   "flags": [],
+   "name": "VODAFONE ALBANIA sh.a",
+   "raw": [
+    "VODAFONE ALBANIA sh.a"
+   ],
+   "issue": 1353,
+   "date": "2026-12-01",
+   "amendment": 69
+  },
+  {
+   "country": "Albania",
+   "op": "LIR",
+   "mcc": "276",
+   "mnc": "03",
+   "note": null,
+   "flags": [],
+   "name": "ONE ALBANIA sh.a",
+   "raw": [
+    "ONE ALBANIA sh.a"
+   ],
+   "issue": 1353,
+   "date": "2026-12-01",
+   "amendment": 69
+  },
+  {
+   "country": "Spain",
+   "op": "ADD",
+   "mcc": "214",
+   "mnc": "33",
+   "note": null,
+   "flags": [],
+   "name": "VODAFONE ESPAÑA, S.A.U.",
+   "raw": [
+    "VODAFONE ESPAÑA, S.A.U."
+   ],
+   "issue": 1353,
+   "date": "2026-12-01",
+   "amendment": 69
+  },
+  {
+   "country": "Spain",
+   "op": "ADD",
+   "mcc": "214",
+   "mnc": "708",
+   "note": null,
+   "flags": [],
+   "name": "GENERALITAT VALENCIANA",
+   "raw": [
+    "GENERALITAT VALENCIANA"
+   ],
+   "issue": 1353,
+   "date": "2026-12-01",
+   "amendment": 69
+  },
+  {
+   "country": "International Mobile, shared code",
+   "op": "ADD",
+   "mcc": "901",
+   "mnc": "13",
+   "note": null,
+   "flags": [],
+   "name": "SIMBA Telecom Pte. Ltd.",
+   "raw": [
+    "SIMBA Telecom Pte. Ltd."
+   ],
+   "issue": 1353,
+   "date": "2026-12-01",
+   "amendment": 69
   }
  ],
  "extra_territorial_lines": [

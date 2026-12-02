@@ -5634,36 +5634,6 @@
    "registry": "ca_cnac",
    "country": "Canada",
    "mcc": "302",
-   "mnc": "151",
-   "holder": null,
-   "status": "returned",
-   "date": null,
-   "remark": "Recovered/Aging Recovered from Cogeco Connexion Inc."
-  },
-  {
-   "registry": "ca_cnac",
-   "country": "Canada",
-   "mcc": "302",
-   "mnc": "152",
-   "holder": null,
-   "status": "returned",
-   "date": null,
-   "remark": "Recovered/Aging Recovered from Cogeco Connexion Inc."
-  },
-  {
-   "registry": "ca_cnac",
-   "country": "Canada",
-   "mcc": "302",
-   "mnc": "160",
-   "holder": null,
-   "status": "returned",
-   "date": null,
-   "remark": "Recovered/Aging Recovered from Sugar Mobile Inc."
-  },
-  {
-   "registry": "ca_cnac",
-   "country": "Canada",
-   "mcc": "302",
    "mnc": "220",
    "holder": "Telus Mobility",
    "status": "assigned",
@@ -5768,7 +5738,7 @@
    "holder": "OpenMobile Inc.",
    "status": "assigned",
    "date": "2026-07-23",
-   "remark": "In Service NULL"
+   "remark": "In Service"
   },
   {
    "registry": "ca_cnac",
@@ -5799,16 +5769,6 @@
    "status": "returned",
    "date": null,
    "remark": "Recovered/Aging Recovered from MPVWifi Inc."
-  },
-  {
-   "registry": "ca_cnac",
-   "country": "Canada",
-   "mcc": "302",
-   "mnc": "352",
-   "holder": null,
-   "status": "returned",
-   "date": null,
-   "remark": "Recovered/Aging Recovered from Lytton Area Wireless Society"
   },
   {
    "registry": "ca_cnac",
@@ -5939,16 +5899,6 @@
    "status": "assigned",
    "date": "2012-02-05",
    "remark": "In Service"
-  },
-  {
-   "registry": "ca_cnac",
-   "country": "Canada",
-   "mcc": "302",
-   "mnc": "540",
-   "holder": null,
-   "status": "returned",
-   "date": null,
-   "remark": "Recovered/Aging Recovered from Rovvr Communications Inc."
   },
   {
    "registry": "ca_cnac",
@@ -6144,26 +6094,6 @@
    "registry": "ca_cnac",
    "country": "Canada",
    "mcc": "302",
-   "mnc": "724",
-   "holder": null,
-   "status": "returned",
-   "date": null,
-   "remark": "Recovered/Aging Recovered from Rogers Communications Canada Inc. (Wireless)"
-  },
-  {
-   "registry": "ca_cnac",
-   "country": "Canada",
-   "mcc": "302",
-   "mnc": "725",
-   "holder": null,
-   "status": "returned",
-   "date": null,
-   "remark": "Recovered/Aging Recovered from Rogers Communications Canada Inc. (Wireless)"
-  },
-  {
-   "registry": "ca_cnac",
-   "country": "Canada",
-   "mcc": "302",
    "mnc": "730",
    "holder": "Terrestar Solutions",
    "status": "assigned",
@@ -6224,16 +6154,6 @@
    "registry": "ca_cnac",
    "country": "Canada",
    "mcc": "302",
-   "mnc": "770",
-   "holder": null,
-   "status": "returned",
-   "date": null,
-   "remark": "Recovered/Aging Recovered from TNW Wireless Inc.."
-  },
-  {
-   "registry": "ca_cnac",
-   "country": "Canada",
-   "mcc": "302",
    "mnc": "780",
    "holder": "SaskTel Mobility",
    "status": "assigned",
@@ -6269,16 +6189,6 @@
    "status": "assigned",
    "date": null,
    "remark": "In Service"
-  },
-  {
-   "registry": "ca_cnac",
-   "country": "Canada",
-   "mcc": "302",
-   "mnc": "821",
-   "holder": null,
-   "status": "returned",
-   "date": null,
-   "remark": "Recovered/Aging Recovered from Rogers Communications Canada Inc. (Wireless)"
   },
   {
    "registry": "ca_cnac",
@@ -9271,7 +9181,167 @@
    "registry": "nl_acm",
    "country": "Netherlands",
    "mcc": "204",
-   "mnc": "20",
+   "mnc": "91",
+   "holder": "Enexis Netbeheer B.V.",
+   "status": "assigned",
+   "date": "2015-10-07",
+   "remark": "korte mobiele netwerkcode (MNC 91)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "00",
+   "holder": "Steam-connect Partner Services B.V.",
+   "status": "assigned",
+   "date": "2020-06-26",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "02",
+   "holder": "Odido Netherlands B.V.",
+   "status": "assigned",
+   "date": "2020-05-29",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "03",
+   "holder": "Enreach B.V.",
+   "status": "assigned",
+   "date": "2011-05-17",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "04",
+   "holder": "VZ Maple B.V.",
+   "status": "assigned",
+   "date": "2026-07-03",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "05",
+   "holder": "Sona Business B.V.",
+   "status": "assigned",
+   "date": "2024-11-28",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "06",
+   "holder": "Wholesale Operator B.V.",
+   "status": "assigned",
+   "date": "2022-06-10",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "07",
+   "holder": "Tata Communications (Netherlands) B.V.",
+   "status": "assigned",
+   "date": "2026-07-21",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "08",
+   "holder": "KPN B.V.",
+   "status": "assigned",
+   "date": "2002-08-08",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "09",
+   "holder": "Lycamobile Netherlands Limited",
+   "status": "assigned",
+   "date": "2009-03-12",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "10",
+   "holder": "KPN B.V.",
+   "status": "assigned",
+   "date": "2004-06-28",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "11",
+   "holder": "Greenet Netwerk B.V.",
+   "status": "assigned",
+   "date": "2016-07-28",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "12",
+   "holder": "KPN B.V.",
+   "status": "assigned",
+   "date": "2002-08-28",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "13",
+   "holder": "Unica Installatietechniek B.V.",
+   "status": "assigned",
+   "date": "2010-10-12",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "14",
+   "holder": "Venus & Mercury Telecom",
+   "status": "assigned",
+   "date": "2018-07-13",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "15",
+   "holder": "Ziggo B.V.",
+   "status": "assigned",
+   "date": "2010-10-18",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "16",
    "holder": "Odido Netherlands B.V.",
    "status": "assigned",
    "date": "1999-03-31",
@@ -9281,7 +9351,37 @@
    "registry": "nl_acm",
    "country": "Netherlands",
    "mcc": "204",
-   "mnc": "16",
+   "mnc": "17",
+   "holder": "Lebara Mobile Netherlands Limited",
+   "status": "assigned",
+   "date": "2025-01-30",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "18",
+   "holder": "Ziggo Services  B.V.",
+   "status": "assigned",
+   "date": "2011-03-08",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "19",
+   "holder": "Mixe Communication Solutions B.V.",
+   "status": "assigned",
+   "date": "2010-08-27",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "20",
    "holder": "Odido Netherlands B.V.",
    "status": "assigned",
    "date": "1999-03-31",
@@ -9301,56 +9401,6 @@
    "registry": "nl_acm",
    "country": "Netherlands",
    "mcc": "204",
-   "mnc": "08",
-   "holder": "KPN B.V.",
-   "status": "assigned",
-   "date": "2002-08-08",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "12",
-   "holder": "KPN B.V.",
-   "status": "assigned",
-   "date": "2002-08-28",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "69",
-   "holder": "KPN B.V.",
-   "status": "assigned",
-   "date": "2003-04-25",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "10",
-   "holder": "KPN B.V.",
-   "status": "assigned",
-   "date": "2004-06-28",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "09",
-   "holder": "Lycamobile Netherlands Limited",
-   "status": "assigned",
-   "date": "2009-03-12",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
    "mnc": "22",
    "holder": "Ministerie van Defensie",
    "status": "assigned",
@@ -9361,240 +9411,10 @@
    "registry": "nl_acm",
    "country": "Netherlands",
    "mcc": "204",
-   "mnc": "19",
-   "holder": "Mixe Communication Solutions B.V.",
-   "status": "assigned",
-   "date": "2010-08-27",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "13",
-   "holder": "Unica Installatietechniek B.V.",
-   "status": "assigned",
-   "date": "2010-10-12",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "15",
-   "holder": "Ziggo B.V.",
-   "status": "assigned",
-   "date": "2010-10-18",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "18",
-   "holder": "Ziggo Services  B.V.",
-   "status": "assigned",
-   "date": "2011-03-08",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "03",
-   "holder": "Enreach B.V.",
-   "status": "assigned",
-   "date": "2011-05-17",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "26",
-   "holder": "SpeakUp B.V.",
-   "status": "assigned",
-   "date": "2011-08-26",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "28",
-   "holder": "Lancelot B.V.",
-   "status": "assigned",
-   "date": "2012-06-12",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "64",
-   "holder": "Zetacom B.V.",
-   "status": "assigned",
-   "date": "2014-06-03",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "91",
-   "holder": "Enexis Netbeheer B.V.",
-   "status": "assigned",
-   "date": "2015-10-07",
-   "remark": "korte mobiele netwerkcode (MNC 91)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
    "mnc": "23",
    "holder": "KORE Wireless Nederland B.V.",
    "status": "assigned",
    "date": "2016-03-14",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "63",
-   "holder": "Bird B.V.",
-   "status": "assigned",
-   "date": "2016-06-30",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "11",
-   "holder": "Greenet Netwerk B.V.",
-   "status": "assigned",
-   "date": "2016-07-28",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "32",
-   "holder": "Cubic³ Ltd",
-   "status": "assigned",
-   "date": "2016-10-25",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "30",
-   "holder": "ASpider Solutions Nederland B.V.",
-   "status": "assigned",
-   "date": "2016-08-26",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "33",
-   "holder": "1GLOBAL Operations (Netherlands) B.V",
-   "status": "assigned",
-   "date": "2017-05-15",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "14",
-   "holder": "Venus & Mercury Telecom",
-   "status": "assigned",
-   "date": "2018-07-13",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "61",
-   "holder": "Alcadis B.V.",
-   "status": "assigned",
-   "date": "2019-09-17",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "02",
-   "holder": "Odido Netherlands B.V.",
-   "status": "assigned",
-   "date": "2020-05-29",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "27",
-   "holder": "W-Tone B.V.",
-   "status": "assigned",
-   "date": "2020-06-26",
-   "remark": "korte mobiele netwerkcode (MNC); ends 30-06-2021"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "29",
-   "holder": "Tismi B.V.",
-   "status": "assigned",
-   "date": "2020-05-18",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "66",
-   "holder": "Utility Connect B.V.",
-   "status": "assigned",
-   "date": "2020-04-29",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "34",
-   "holder": "Victor Mobile NL B.V.",
-   "status": "assigned",
-   "date": "2020-06-30",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "00",
-   "holder": "Steam-connect Partner Services B.V.",
-   "status": "assigned",
-   "date": "2020-06-26",
-   "remark": "korte mobiele netwerkcode (MNC)"
-  },
-  {
-   "registry": "nl_acm",
-   "country": "Netherlands",
-   "mcc": "204",
-   "mnc": "25",
-   "holder": "CapX Nederland B.V.",
-   "status": "assigned",
-   "date": "2021-04-01",
    "remark": "korte mobiele netwerkcode (MNC)"
   },
   {
@@ -9611,30 +9431,60 @@
    "registry": "nl_acm",
    "country": "Netherlands",
    "mcc": "204",
-   "mnc": "62",
-   "holder": "RGTN Wholesale Netherlands B.V.",
+   "mnc": "25",
+   "holder": "CapX Nederland B.V.",
    "status": "assigned",
-   "date": "2022-01-25",
+   "date": "2021-04-01",
    "remark": "korte mobiele netwerkcode (MNC)"
   },
   {
    "registry": "nl_acm",
    "country": "Netherlands",
    "mcc": "204",
-   "mnc": "06",
-   "holder": "Wholesale Operator B.V.",
+   "mnc": "26",
+   "holder": "SpeakUp B.V.",
    "status": "assigned",
-   "date": "2022-06-10",
+   "date": "2011-08-26",
    "remark": "korte mobiele netwerkcode (MNC)"
   },
   {
    "registry": "nl_acm",
    "country": "Netherlands",
    "mcc": "204",
-   "mnc": "67",
-   "holder": "Koning & Hartman B.V.",
+   "mnc": "27",
+   "holder": "W-Tone B.V.",
    "status": "assigned",
-   "date": "2025-02-28",
+   "date": "2020-06-26",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "28",
+   "holder": "Lancelot B.V.",
+   "status": "assigned",
+   "date": "2012-06-12",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "29",
+   "holder": "Tismi B.V.",
+   "status": "assigned",
+   "date": "2020-05-18",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "30",
+   "holder": "ASpider Solutions Nederland B.V.",
+   "status": "assigned",
+   "date": "2016-08-26",
    "remark": "korte mobiele netwerkcode (MNC)"
   },
   {
@@ -9651,30 +9501,30 @@
    "registry": "nl_acm",
    "country": "Netherlands",
    "mcc": "204",
-   "mnc": "17",
-   "holder": "Lebara Mobile Netherlands Limited",
+   "mnc": "32",
+   "holder": "Cubic³ Ltd",
    "status": "assigned",
-   "date": "2025-01-30",
+   "date": "2016-10-25",
    "remark": "korte mobiele netwerkcode (MNC)"
   },
   {
    "registry": "nl_acm",
    "country": "Netherlands",
    "mcc": "204",
-   "mnc": "05",
-   "holder": "Sona Business B.V.",
+   "mnc": "33",
+   "holder": "1GLOBAL Operations (Netherlands) B.V",
    "status": "assigned",
-   "date": "2024-11-28",
+   "date": "2017-05-15",
    "remark": "korte mobiele netwerkcode (MNC)"
   },
   {
    "registry": "nl_acm",
    "country": "Netherlands",
    "mcc": "204",
-   "mnc": "07",
-   "holder": "Tata Communications (Netherlands) B.V.",
+   "mnc": "34",
+   "holder": "Victor Mobile NL B.V.",
    "status": "assigned",
-   "date": "2026-07-21",
+   "date": "2020-06-30",
    "remark": "korte mobiele netwerkcode (MNC)"
   },
   {
@@ -9691,10 +9541,60 @@
    "registry": "nl_acm",
    "country": "Netherlands",
    "mcc": "204",
-   "mnc": "04",
-   "holder": "VZ Maple B.V.",
+   "mnc": "61",
+   "holder": "Alcadis B.V.",
    "status": "assigned",
-   "date": "2026-07-03",
+   "date": "2019-09-17",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "62",
+   "holder": "RGTN Wholesale Netherlands B.V.",
+   "status": "assigned",
+   "date": "2022-01-25",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "63",
+   "holder": "Bird B.V.",
+   "status": "assigned",
+   "date": "2016-06-30",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "64",
+   "holder": "Zetacom B.V.",
+   "status": "assigned",
+   "date": "2014-06-03",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "66",
+   "holder": "Utility Connect B.V.",
+   "status": "assigned",
+   "date": "2020-04-29",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "67",
+   "holder": "Koning & Hartman B.V.",
+   "status": "assigned",
+   "date": "2025-02-28",
    "remark": "korte mobiele netwerkcode (MNC)"
   },
   {
@@ -9705,6 +9605,16 @@
    "holder": "UltraBand B.V.",
    "status": "assigned",
    "date": "2026-09-25",
+   "remark": "korte mobiele netwerkcode (MNC)"
+  },
+  {
+   "registry": "nl_acm",
+   "country": "Netherlands",
+   "mcc": "204",
+   "mnc": "69",
+   "holder": "KPN B.V.",
+   "status": "assigned",
+   "date": "2003-04-25",
    "remark": "korte mobiele netwerkcode (MNC)"
   }
  ],

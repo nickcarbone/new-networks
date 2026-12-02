@@ -12544,7 +12544,7 @@
    "nat_holder": "OpenMobile Inc.",
    "nat_status": "assigned",
    "nat_date": "2026-07-23",
-   "nat_remark": "In Service NULL",
+   "nat_remark": "In Service",
    "elsewhere": null
   },
   {
@@ -20127,7 +20127,7 @@
    "nat_holder": "W-Tone B.V.",
    "nat_status": "assigned",
    "nat_date": "2020-06-26",
-   "nat_remark": "korte mobiele netwerkcode (MNC); ends 30-06-2021",
+   "nat_remark": "korte mobiele netwerkcode (MNC)",
    "elsewhere": null
   },
   {

@@ -178,9 +178,82 @@
   ],
   "1352": [
    68
+  ],
+  "1353": [
+   69
   ]
  },
  "entries": [
+  {
+   "issue": 1353,
+   "amendment": 69,
+   "country": "Albania",
+   "op": "ADD",
+   "mcc": "276",
+   "mnc": "04",
+   "name": "ONE ALBANIA sh.a",
+   "note": null
+  },
+  {
+   "issue": 1353,
+   "amendment": 69,
+   "country": "Albania",
+   "op": "LIR",
+   "mcc": "276",
+   "mnc": "01",
+   "name": "ONE ALBANIA sh.a",
+   "note": null
+  },
+  {
+   "issue": 1353,
+   "amendment": 69,
+   "country": "Albania",
+   "op": "LIR",
+   "mcc": "276",
+   "mnc": "02",
+   "name": "VODAFONE ALBANIA sh.a",
+   "note": null
+  },
+  {
+   "issue": 1353,
+   "amendment": 69,
+   "country": "Albania",
+   "op": "LIR",
+   "mcc": "276",
+   "mnc": "03",
+   "name": "ONE ALBANIA sh.a",
+   "note": null
+  },
+  {
+   "issue": 1353,
+   "amendment": 69,
+   "country": "Spain",
+   "op": "ADD",
+   "mcc": "214",
+   "mnc": "33",
+   "name": "VODAFONE ESPAÑA, S.A.U.",
+   "note": null
+  },
+  {
+   "issue": 1353,
+   "amendment": 69,
+   "country": "Spain",
+   "op": "ADD",
+   "mcc": "214",
+   "mnc": "708",
+   "name": "GENERALITAT VALENCIANA",
+   "note": null
+  },
+  {
+   "issue": 1353,
+   "amendment": 69,
+   "country": "International Mobile, shared code",
+   "op": "ADD",
+   "mcc": "901",
+   "mnc": "13",
+   "name": "SIMBA Telecom Pte. Ltd.",
+   "note": null
+  },
   {
    "issue": 1352,
    "amendment": 68,

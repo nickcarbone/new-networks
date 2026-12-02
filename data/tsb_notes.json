@@ -235,5 +235,14 @@
   "kind": "trial",
   "text": "Following the completion of the trial by E-Space Inc., TSB informs of the expiration of the assignment to E-Space Inc. of trial\nnumbering resource E.212 MCC 991 with MNC 04.\nThe assignee has duly discontinued the use of the trial resource and has returned it to TSB at the end of the assignment\nperiod, 18 October 2026. The returned trial numbering resource E.212 MCC 991 with MNC 04 is at the disposal of the TSB\nDirector.\n\n\n\n\nNo. 1351 - 6 ITU Operational Bulletin",
   "codes": []
+ },
+ {
+  "issue": 1353,
+  "date": "2026-12-01",
+  "kind": "international_mobile",
+  "text": "\n\nAssociated with shared mobile country code 901 (MCC), the following two-digit mobile network code (MNC) have been\nassigned.\n\n                                                        Mobile Country Code (MCC) and\n                      Network                                                                  Date of assignment\n                                                         Mobile Network Code (MNC)\n SIMBA Telecom Pte. Ltd.                                             901 13                     6 November 2026\n\n\n\n\n                                                                                  ITU Operational Bulletin No. 1353 - 7",
+  "codes": [
+   "901 13"
+  ]
  }
 ]

@@ -3442,6 +3442,25 @@
   },
   {
    "mcc": "214",
+   "mnc": "33",
+   "country": "Spain",
+   "scope": "geographic",
+   "network": "VODAFONE ESPAÑA, S.A.U.",
+   "status": "active",
+   "history": [
+    {
+     "event": "assigned",
+     "issue": 1353,
+     "date": "2026-12-01",
+     "network": "VODAFONE ESPAÑA, S.A.U."
+    }
+   ],
+   "type": "mno",
+   "type_tier": "inferred",
+   "type_basis": "known holder: vodafone"
+  },
+  {
+   "mcc": "214",
    "mnc": "34",
    "country": "Spain",
    "scope": "geographic",
@@ -3717,6 +3736,25 @@
    "type": "government",
    "type_tier": "name",
    "type_basis": "holder name contains “ministerio”"
+  },
+  {
+   "mcc": "214",
+   "mnc": "708",
+   "country": "Spain",
+   "scope": "geographic",
+   "network": "GENERALITAT VALENCIANA",
+   "status": "active",
+   "history": [
+    {
+     "event": "assigned",
+     "issue": 1353,
+     "date": "2026-12-01",
+     "network": "GENERALITAT VALENCIANA"
+    }
+   ],
+   "type": "unclassified",
+   "type_tier": null,
+   "type_basis": null
   },
   {
    "mcc": "214",
@@ -14172,7 +14210,7 @@
    "mnc": "01",
    "country": "Albania",
    "scope": "geographic",
-   "network": "ONE TELECOMMUNICATIONS sh.a",
+   "network": "ONE ALBANIA sh.a",
    "status": "active",
    "history": [
     {
@@ -14180,18 +14218,25 @@
      "issue": 1280,
      "date": "2023-11-15",
      "network": "ONE TELECOMMUNICATIONS sh.a"
+    },
+    {
+     "event": "amended",
+     "issue": 1353,
+     "date": "2026-12-01",
+     "network": "ONE ALBANIA sh.a",
+     "previous": "ONE TELECOMMUNICATIONS sh.a"
     }
    ],
-   "type": "operator",
-   "type_tier": "name",
-   "type_basis": "holder name describes a public telecoms operator; MNO or MVNO not determined"
+   "type": "unclassified",
+   "type_tier": null,
+   "type_basis": null
   },
   {
    "mcc": "276",
    "mnc": "02",
    "country": "Albania",
    "scope": "geographic",
-   "network": "Vodafone Albania",
+   "network": "VODAFONE ALBANIA sh.a",
    "status": "active",
    "history": [
     {
@@ -14199,6 +14244,13 @@
      "issue": 1280,
      "date": "2023-11-15",
      "network": "Vodafone Albania"
+    },
+    {
+     "event": "amended",
+     "issue": 1353,
+     "date": "2026-12-01",
+     "network": "VODAFONE ALBANIA sh.a",
+     "previous": "Vodafone Albania"
     }
    ],
    "type": "mno",
@@ -14210,7 +14262,7 @@
    "mnc": "03",
    "country": "Albania",
    "scope": "geographic",
-   "network": "ALBTELECOM sh.a.",
+   "network": "ONE ALBANIA sh.a",
    "status": "active",
    "history": [
     {
@@ -14218,11 +14270,37 @@
      "issue": 1280,
      "date": "2023-11-15",
      "network": "ALBTELECOM sh.a."
+    },
+    {
+     "event": "amended",
+     "issue": 1353,
+     "date": "2026-12-01",
+     "network": "ONE ALBANIA sh.a",
+     "previous": "ALBTELECOM sh.a."
     }
    ],
-   "type": "mno",
-   "type_tier": "inferred",
-   "type_basis": "known holder: albtelecom"
+   "type": "unclassified",
+   "type_tier": null,
+   "type_basis": null
+  },
+  {
+   "mcc": "276",
+   "mnc": "04",
+   "country": "Albania",
+   "scope": "geographic",
+   "network": "ONE ALBANIA sh.a",
+   "status": "active",
+   "history": [
+    {
+     "event": "assigned",
+     "issue": 1353,
+     "date": "2026-12-01",
+     "network": "ONE ALBANIA sh.a"
+    }
+   ],
+   "type": "unclassified",
+   "type_tier": null,
+   "type_basis": null
   },
   {
    "mcc": "278",
@@ -49225,6 +49303,25 @@
    "type": "maritime_aviation",
    "type_tier": "inferred",
    "type_basis": "known holder: maritime communications partner"
+  },
+  {
+   "mcc": "901",
+   "mnc": "13",
+   "country": "International (shared code)",
+   "scope": "international",
+   "network": "SIMBA Telecom Pte. Ltd.",
+   "status": "active",
+   "history": [
+    {
+     "event": "assigned",
+     "issue": 1353,
+     "date": "2026-12-01",
+     "network": "SIMBA Telecom Pte. Ltd."
+    }
+   ],
+   "type": "operator",
+   "type_tier": "name",
+   "type_basis": "holder name describes a public telecoms operator; MNO or MVNO not determined"
   },
   {
    "mcc": "901",
